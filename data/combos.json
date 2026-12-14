@@ -1,0 +1,79 @@
+[
+  {
+    "key": "dbs_zamasu__sys_authority_sin",
+    "charName": "Fused Zamasu",
+    "charForm": "Infinite / Astral Zamasu",
+    "verse": "Dragon Ball Super",
+    "sysName": "Witch Factor / Authority of Sin",
+    "creator": "Vishal",
+    "up": 1,
+    "down": 0,
+    "voters": {
+      "rTxxcGjLZo3S_KMWAAAD": "up"
+    }
+  },
+  {
+    "key": "sm_cosmos__sys_servant",
+    "charName": "Sailor Cosmos",
+    "charForm": "Ultimate Future Form",
+    "verse": "Sailor Moon",
+    "sysName": "Servant Class Container",
+    "creator": "Vishal2",
+    "up": 1,
+    "down": 0,
+    "voters": {
+      "GWbfX6OvKrNef8h0AAAD": "up"
+    }
+  },
+  {
+    "key": "sm_usagi__sys_incarnation",
+    "charName": "Usagi Tsukino",
+    "charForm": "Eternal Sailor Moon",
+    "verse": "Sailor Moon",
+    "sysName": "Incarnation",
+    "creator": "Vishal",
+    "up": 0,
+    "down": 0,
+    "voters": {}
+  },
+  {
+    "key": "jjk_megumi__sys_full_counter",
+    "charName": "Megumi Fushiguro",
+    "charForm": "Ten Shadows Technique",
+    "verse": "Jujutsu Kaisen",
+    "sysName": "Full Counter (Magic / Physical)",
+    "creator": "asjdoiq",
+    "up": 2,
+    "down": 0,
+    "voters": {
+      "ATn2SwP4xADWKnn4AAAC": "up",
+      "QXVgJkQ8gdWs547dAAAB": "up"
+    }
+  },
+  {
+    "key": "jojo_giorno__sys_wild_card",
+    "charName": "Giorno Giovanna",
+    "charForm": "Gold Experience Requiem",
+    "verse": "JoJo (All Parts)",
+    "sysName": "Wild Card Persona Contract",
+    "creator": "Vishal",
+    "up": 1,
+    "down": 0,
+    "voters": {
+      "prj8VBvwvJMXHOL-AAAD": "up"
+    }
+  },
+  {
+    "key": "bleach_kenpachi__sys_servant",
+    "charName": "Kenpachi Zaraki",
+    "charForm": "Bankai (Oni Form)",
+    "verse": "Bleach TYBW",
+    "sysName": "Servant Class Container",
+    "creator": "Vishal",
+    "up": 1,
+    "down": 0,
+    "voters": {
+      "prj8VBvwvJMXHOL-AAAD": "up"
+    }
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "sys_domain",
+    "name": "Cursed Energy & Domain Expansion",
+    "verse": "Jujutsu Kaisen",
+    "powerLevel": "High",
+    "mechanic": "Grants Cursed Energy reinforcement, Black Flash critical hits, and a closed-barrier Domain Expansion with a guaranteed sure-hit version of the character's signature move.",
+    "drawback": "Suffers temporary technique burnout and energy exhaustion if the barrier is shattered from the outside."
+  },
+  {
+    "id": "sys_heavenly_restriction",
+    "name": "Heavenly Restriction",
+    "verse": "Jujutsu Kaisen",
+    "powerLevel": "Equalizer",
+    "mechanic": "Strips 100% of the character's magic, ki, chakra, or supernatural powers in exchange for peak superhuman physicals, hyper-senses, and total invisibility to energy barriers and sensors.",
+    "drawback": "Cannot use any energy blasts, magic spells, or supernatural hax from their original kit."
+  },
+  {
+    "id": "sys_bankai",
+    "name": "Bankai Release",
+    "verse": "Bleach",
+    "powerLevel": "High",
+    "mechanic": "Multiplies combat output by 5x–10x and manifests the character's weapon or fighting style as a colossal spiritual entity or arena effect.",
+    "drawback": "Drains stamina rapidly and permanently breaks if shattered during battle."
+  },
+  {
+    "id": "sys_schrift",
+    "name": "Quincy Schrift",
+    "verse": "Bleach TYBW",
+    "powerLevel": "High",
+    "mechanic": "Grants a single-letter conceptual keyword ability based on the character's personality (e.g., The Miracle, The Balance, The Fear).",
+    "drawback": "Relies entirely on clever application of the keyword rather than raw stat boosts."
+  },
+  {
+    "id": "sys_eight_gates",
+    "name": "Eight Inner Gates",
+    "verse": "Naruto Shippuden",
+    "powerLevel": "High",
+    "mechanic": "Unlocks exponential physical speed and space-bending taijutsu output up to the 8th Gate of Death.",
+    "drawback": "Progressively tears the user's muscles and bones apart; opening the 8th Gate is fatal after a few minutes."
+  },
+  {
+    "id": "sys_super_saiyan",
+    "name": "Super Saiyan Transformation",
+    "verse": "Dragon Ball Super",
+    "powerLevel": "High",
+    "mechanic": "Grants a massive flat multiplier to speed, strength, and energy projection.",
+    "drawback": "Fuels combat aggression and drains stamina rapidly if the character lacks emotional control."
+  },
+  {
+    "id": "sys_gear5",
+    "name": "Gear 5 / Nika Awakening",
+    "verse": "One Piece",
+    "powerLevel": "High",
+    "mechanic": "Turns the user and surrounding terrain into rubber with cartoonish physics-bending freedom.",
+    "drawback": "Rapidly exhausts the user into a shriveled, helpless state once the timer runs out."
+  },
+  {
+    "id": "sys_logia",
+    "name": "Logia Devil Fruit",
+    "verse": "One Piece",
+    "powerLevel": "Mid",
+    "mechanic": "Turns the user's body into a natural element matching their fighting style, causing non-infused physical attacks to pass straight through.",
+    "drawback": "Leaves the user completely paralyzed if submerged in standing water and vulnerable to elemental counters."
+  },
+  {
+    "id": "sys_conquerors",
+    "name": "Conqueror's Haki Infusion",
+    "verse": "One Piece",
+    "powerLevel": "Mid",
+    "mechanic": "Coats the user's limbs or weapons in willpower shockwaves that strike without physical contact and knock out weak-willed foes.",
+    "drawback": "Effectiveness scales strictly with the character's canon willpower and kingly ambition."
+  },
+  {
+    "id": "sys_requiem",
+    "name": "Requiem Stand",
+    "verse": "JoJo's Bizarre Adventure",
+    "powerLevel": "High",
+    "mechanic": "Manifests a ghost-like guardian with a passive, reality-warping ability tailored to the user's immediate survival goal.",
+    "drawback": "Ability is hyper-specific to the current situation rather than general destruction."
+  },
+  {
+    "id": "sys_shadow_game",
+    "name": "Shadow Game",
+    "verse": "Yu-Gi-Oh!",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Forces both fighters into a binding turn-based or rule-based game; breaking rules or losing inflicts an immediate Penalty Game on the soul.",
+    "drawback": "Direct physical brawling is paused until the game's win condition is resolved."
+  },
+  {
+    "id": "sys_eyes_of_lord",
+    "name": "Eyes of the Lord",
+    "verse": "Record of Ragnarok",
+    "powerLevel": "High",
+    "mechanic": "Allows the user to automatically dodge and copy any physical or divine technique they witness.",
+    "drawback": "Overheats the user's nervous system and blinds them if pushed under continuous high-speed pressure."
+  },
+  {
+    "id": "sys_imagine_breaker",
+    "name": "Imagine Breaker",
+    "verse": "Index / Railgun",
+    "powerLevel": "Equalizer",
+    "mechanic": "Negates any supernatural, magical, divine, or reality-warping ability upon contact with the user's right hand.",
+    "drawback": "Only works on the right hand and offers zero protection against normal physical objects or martial arts."
+  },
+  {
+    "id": "sys_esper",
+    "name": "Level 5 Esper Calculation",
+    "verse": "Index / Railgun",
+    "powerLevel": "Mid",
+    "mechanic": "Grants physics-defying control over a specific scientific phenomenon (vectors, electromagnetism, or teleportation).",
+    "drawback": "Requires complex real-time mental math; distraction or brain fog shuts the power down."
+  },
+  {
+    "id": "sys_spiral_power",
+    "name": "Spiral Power",
+    "verse": "TTGL",
+    "powerLevel": "High",
+    "mechanic": "Scales the user's size, energy output, and probability manipulation infinitely based on sheer willpower and fighting spirit.",
+    "drawback": "Fizzles out completely if the character is nihilistic, apathetic, or loses confidence."
+  },
+  {
+    "id": "sys_ultimate_skill",
+    "name": "Ultimate Skill & AI Sub-Mind",
+    "verse": "Tensura",
+    "powerLevel": "High",
+    "mechanic": "Grants an automated combat AI that optimizes movements and stacks elemental/physical resistances.",
+    "drawback": "Consumes massive energy reserves to actively rewrite natural laws."
+  },
+  {
+    "id": "sys_incarnation",
+    "name": "Incarnation",
+    "verse": "SAO Alicization",
+    "powerLevel": "Mid",
+    "mechanic": "Allows the user's pure imagination and conviction to overwrite reality, heal wounds, and extend weapon range.",
+    "drawback": "Backfires instantly if the character experiences self-doubt or believes they are losing."
+  },
+  {
+    "id": "sys_shadow_extraction",
+    "name": "Shadow Extraction",
+    "verse": "Solo Leveling",
+    "powerLevel": "Mid",
+    "mechanic": "Lets the user resurrect defeated enemies or environmental hazards as loyal, regenerating Shadow Soldiers.",
+    "drawback": "Starts with zero summons until the user defeats something in the arena."
+  },
+  {
+    "id": "sys_servant",
+    "name": "Servant Class Container",
+    "verse": "Fate Series",
+    "powerLevel": "High",
+    "mechanic": "Grants spiritual-body intangibility and crystallizes the character's signature feat into a trump-card Noble Phantasm.",
+    "drawback": "Burns through a finite mana pool rapidly if the Noble Phantasm is spammed."
+  },
+  {
+    "id": "sys_red_blue_truth",
+    "name": "Red & Blue Truths",
+    "verse": "Umineko",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Statements spoken in Red become physical reality unless the opponent counters with a valid Blue Truth logical theory.",
+    "drawback": "Speaking a false Red Truth chokes the user immediately."
+  },
+  {
+    "id": "sys_devil_contract",
+    "name": "Devil Contract",
+    "verse": "Chainsaw Man",
+    "powerLevel": "Mid",
+    "mechanic": "Grants a devastating summon or conceptual ability (Future Sight, Fox Devil, or Curse instant-kill).",
+    "drawback": "Permanently sacrifices a body part, sense, or years of lifespan on every activation."
+  },
+  {
+    "id": "sys_psychic_limiters",
+    "name": "Psychic Limiters",
+    "verse": "Saiki K.",
+    "powerLevel": "High",
+    "mechanic": "Grants god-tier telepathy, psychokinesis, and passive reality warping via two head antennas.",
+    "drawback": "If one antenna is knocked loose, the user's powers spiral out of control and destroy the arena indiscriminately."
+  },
+  {
+    "id": "sys_nen_vow",
+    "name": "Nen Vow & Restriction",
+    "verse": "Hunter x Hunter (2011)",
+    "powerLevel": "Mid",
+    "mechanic": "Multiplies the user's output exponentially in exchange for swearing a strict, in-character rule.",
+    "drawback": "Breaking the self-imposed rule instantly strips all powers or kills the user."
+  },
+  {
+    "id": "sys_goku_uniform",
+    "name": "Three-Star Goku Uniform",
+    "verse": "Kill la Kill",
+    "powerLevel": "Low",
+    "mechanic": "Grants superhuman physical enhancement and a specialized weapon tied to the character's personality or hobby.",
+    "drawback": "Instantly shatters into harmless thread if the single Banshi fiber is snipped."
+  },
+  {
+    "id": "sys_breathing",
+    "name": "Total Concentration Breathing",
+    "verse": "Demon Slayer",
+    "powerLevel": "Low",
+    "mechanic": "Supercharges blood flow, reflexes, and swordsmanship while unlocking X-ray Transparent World prediction.",
+    "drawback": "Relies strictly on human lung capacity and physical stamina."
+  },
+  {
+    "id": "sys_death_note",
+    "name": "Death Note (+ Shinigami Eyes)",
+    "verse": "Death Note",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Kills any human target within 40 seconds by writing their true name while picturing their face (includes Shinigami Eyes if the user already owns a Death Note).",
+    "drawback": "Completely useless against non-humans, gods, robots, or characters with secret identities."
+  },
+    {
+    "id": "sys_alchemy",
+    "name": "Alchemy & Equivalent Exchange",
+    "verse": "Fullmetal Alchemist",
+    "powerLevel": "Mid",
+    "mechanic": "Lets the user clap their hands to instantly reshape terrain, walls, weapons, and matter on contact without a transmutation circle.",
+    "drawback": "Strictly bound by Equivalent Exchange (cannot create energy or mass out of thin air) and fails if the user's hands are restrained."
+  },
+  {
+    "id": "sys_geass",
+    "name": "Geass — Absolute Eye Command",
+    "verse": "Code Geass",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Grants one absolute eye-contact mental power (unbreakable obedience, memory rewrite, or brief personal time-stop).",
+    "drawback": "Works strictly once per target, requires direct unobstructed eye contact, and can accidentally trigger if the user loses focus."
+  },
+  {
+    "id": "sys_authority_sin",
+    "name": "Witch Factor / Authority of Sin",
+    "verse": "Re:Zero",
+    "powerLevel": "High",
+    "mechanic": "Grants a twisted conceptual power (such as stopping personal time, invisible unseen hands, or sharing physical damage with foes).",
+    "drawback": "Inflicts severe mental corruption, excruciating pain, or fatal heart recoil if used for more than a few seconds."
+  },
+  {
+    "id": "sys_medaka_minus",
+    "name": "Minus Skill (All Fiction / Book Maker)",
+    "verse": "Medaka Box",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Lets the user either erase specific injuries/events from reality or drag an opponent's stats and skills down to the user's exact level.",
+    "drawback": "Curse of the Minus: the user subconsciously self-sabotages and can never achieve a clean, acknowledged victory."
+  },
+  {
+    "id": "sys_negator",
+    "name": "Negator Rule (Undead / Unluck)",
+    "verse": "Undead Unluck",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Negates one universal concept around the user—either denying any definition of death or summoning catastrophic bad-luck meteors on physical touch.",
+    "drawback": "The ability is permanently active and cannot be turned off, harming allies or ruining the user's own footing."
+  },
+  {
+    "id": "sys_wild_card",
+    "name": "Wild Card Persona Contract",
+    "verse": "Persona / SMT",
+    "powerLevel": "Mid",
+    "mechanic": "Summons mythological guardians that grant elemental immunities (Null/Repel Physical or Fire) and Almighty attacks that pierce shields.",
+    "drawback": "Each Persona carries a fatal elemental weakness—getting hit by that element instantly knocks the user down."
+  },
+  {
+    "id": "sys_titan_shifter",
+    "name": "Nine Titans Transformation",
+    "verse": "Attack on Titan",
+    "powerLevel": "Low",
+    "mechanic": "Transforms the user into a 15-to-60-meter steam-emitting Titan with hardened crystal armor and rapid limb regeneration.",
+    "drawback": "Leaves the user's real human body exposed inside the nape of the neck and severely slows down their reaction speed."
+  },
+  {
+    "id": "sys_dragon_slayer",
+    "name": "Dragon Slayer Magic",
+    "verse": "Fairy Tail",
+    "powerLevel": "Mid",
+    "mechanic": "Grants total immunity to one element matching the user's style and lets them eat that element mid-fight to fully heal and refill energy.",
+    "drawback": "Induces crippling motion sickness on any moving platform, vehicle, or shifting terrain, and cannot eat elements they created themselves."
+  },
+  {
+    "id": "sys_magic_knight",
+    "name": "Grimoire & Mana Zone",
+    "verse": "Black Clover",
+    "powerLevel": "Mid",
+    "mechanic": "Lets the user hijack all ambient energy in the arena to launch spells from blind spots and boost reaction speeds.",
+    "drawback": "Completely useless in energy-void environments or against opponents with anti-energy / power-negation traits."
+  },
+  {
+    "id": "sys_vector_shield",
+    "name": "Passive Vector Redirection",
+    "verse": "Index / Railgun",
+    "powerLevel": "High",
+    "mechanic": "Automatically reflects any incoming projectile, punch, heat, or shockwave with a physical vector back at the attacker.",
+    "drawback": "Fails against non-vector conceptual hax, spatial teleportation inside the barrier, or attacks pulled backward right before impact."
+  },
+  {
+    "id": "sys_mystic_eyes",
+    "name": "Mystic Eyes of Death Perception",
+    "verse": "Tsukihime",
+    "powerLevel": "Equalizer",
+    "mechanic": "Lets the user see glowing 'Lines of Death' on anything—allowing a normal blade or strike to permanently kill immortals, barriers, or magic.",
+    "drawback": "Provides zero speed or durability boost and causes severe nosebleeds and brain strain if kept active too long."
+  },
+  {
+    "id": "sys_kagune",
+    "name": "Kagune & RC Cell Regeneration",
+    "verse": "Tokyo Ghoul",
+    "powerLevel": "Low",
+    "mechanic": "Grants rapid limb regeneration and predatory muscle-tendrils capable of piercing steel and adapting shape mid-combat.",
+    "drawback": "Triggers an uncontrollable cannibalistic hunger frenzy that ruins tactical focus and burns stamina rapidly."
+  },
+  {
+    "id": "sys_ki_control",
+    "name": "Ultra Instinct (Autonomous Sign)",
+    "verse": "Dragon Ball Super",
+    "powerLevel": "High",
+    "mechanic": "Separates consciousness from body so the user dodges and counters every physical threat automatically without thinking.",
+    "drawback": "Overthinking or emotional anger immediately breaks the form and inflicts massive bodily recoil."
+  },
+  {
+    "id": "sys_full_counter",
+    "name": "Full Counter (Magic / Physical)",
+    "verse": "Seven Deadly Sins",
+    "powerLevel": "Equalizer",
+    "mechanic": "Reflects any incoming supernatural or energy attack straight back at the attacker with more than double the force.",
+    "drawback": "Requires timing a physical swing/parry and cannot reflect indirect, passive, or pure non-energy attacks."
+  },
+  {
+    "id": "sys_vector_spear",
+    "name": "Longinus / Sacred Gear (Boosted Gear)",
+    "verse": "High School DxD",
+    "powerLevel": "High",
+    "mechanic": "Doubles the user's power every 10 seconds ('Boost!') and transfers multiplied energy into attacks or allies.",
+    "drawback": "Resetting focus or taking heavy damage interrupts the 10-second stacking rhythm."
+  },
+  {
+    "id": "sys_truth_orbs",
+    "name": "Truth-Seeking Orbs (x9)",
+    "verse": "Naruto Shippuden",
+    "powerLevel": "High",
+    "mechanic": "Grants 9 floating black spheres that reshape into shields/weapons and erase matter and energy on contact.",
+    "drawback": "Cannot travel more than 70 meters from the user and can be shattered by natural/sage energy."
+  },
+  {
+    "id": "sys_zanpakuto_shikai",
+    "name": "Kyoka Suigetsu (Complete Hypnosis)",
+    "verse": "Bleach",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Anyone who sees the user's weapon release has all five senses and energy perception completely controlled by illusions.",
+    "drawback": "Does not work on blind fighters, and touching the blade directly before release cancels the hypnosis."
+  },
+  {
+    "id": "sys_hamon",
+    "name": "Hamon (Sunlight Ripple Energy)",
+    "verse": "JoJo's Bizarre Adventure",
+    "powerLevel": "Low",
+    "mechanic": "Channels solar-frequency energy through breathing to heal wounds, walk on water, and vaporize undead/vampiric foes.",
+    "drawback": "Stops working completely if the user's breathing is interrupted or their throat is blocked."
+  },
+  {
+    "id": "sys_quirk_ofa",
+    "name": "One For All (100% + Gearshift)",
+    "verse": "My Hero Academia",
+    "powerLevel": "Mid",
+    "mechanic": "Stockpiles multi-generational kinetic force alongside Danger Sense, Blackwhip tendrils, and speed-warping Gearshift.",
+    "drawback": "Using 100% shatters the user's own limbs unless they pace output, and Gearshift leaves them breathless after 5 minutes."
+  },
+  {
+    "id": "sys_railgun_coin",
+    "name": "Electromaster (Level 5 Railgun)",
+    "verse": "Index / Railgun",
+    "powerLevel": "Mid",
+    "mechanic": "Grants magnet-riding mobility, iron-sand chainsaw constructs, and Mach-3 electromagnetic Railgun projectiles.",
+    "drawback": "Metallic coins/debris melt rapidly and high-voltage output shorts out around water or insulated rubber."
+  },
+  {
+    "id": "sys_demon_blood",
+    "name": "Upper Moon Demon Physiology",
+    "verse": "Demon Slayer",
+    "powerLevel": "Mid",
+    "mechanic": "Grants near-instant cellular regeneration, infinite stamina, and lethal Blood Demon Art shockwaves.",
+    "drawback": "Direct sunlight instantly turns the user into ash, and decapitation by a sun-infused blade is fatal."
+  },
+  {
+    "id": "sys_reality_marble",
+    "name": "Reality Marble (Unlimited Blade Works)",
+    "verse": "Fate Series",
+    "powerLevel": "High",
+    "mechanic": "Pulls the opponent into a barren landscape filled with thousands of copied legendary weapons fired like rain.",
+    "drawback": "Costs immense mana every second to stop the planet from crushing the pocket dimension."
+  }
+
+]

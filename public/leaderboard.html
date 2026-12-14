@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VerseClash — Hall of Fame Combo Leaderboard</title>
+  <script>
+    const tw = document.createElement('script');
+    tw.src = ['https://', 'cdn.', 'tailwindcss.com'].join('');
+    tw.onload = () => document.body.classList.remove('opacity-0');
+    document.head.appendChild(tw);
+  </script>
+  <style>
+    body {
+      background-color: #090c12;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(245, 158, 11, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(139, 92, 246, 0.1), transparent 40%);
+      color: #f1f5f9;
+      font-family: system-ui, -apple-system, sans-serif;
+      transition: opacity 0.2s ease-in;
+    }
+  </style>
+</head>
+<body class="opacity-0 min-h-screen flex flex-col">
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="border-b border-slate-800/90 bg-slate-950/80 backdrop-blur-md px-6 py-3.5 flex justify-between items-center sticky top-0 z-20">
+    <a href="/" class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-400 to-purple-600 flex items-center justify-center font-black text-slate-950 text-lg shadow">
+        V
+      </div>
+      <span class="text-xl font-black tracking-wider bg-gradient-to-r from-amber-300 via-rose-400 to-purple-400 bg-clip-text text-transparent">
+        VERSECLASH
+      </span>
+    </a>
+
+    <a href="/" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider shadow transition">
+      ⚔️ Back to Arena
+    </a>
+  </header>
+
+  <!-- MAIN LEADERBOARD CONTENT -->
+  <main class="flex-1 max-w-4xl w-full mx-auto p-6 space-y-6">
+    <div class="text-center space-y-2">
+      <span class="inline-block px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-[11px] font-extrabold uppercase tracking-widest">
+        Community Hall of Fame
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-black text-white">Top Rated Cross-Verse Combos</h1>
+      <p class="text-slate-400 text-sm">Ranked live by community 👍 and 👎 votes across all matches.</p>
+    </div>
+
+    <div id="leaderboardContainer" class="space-y-3">
+      <p class="text-center text-slate-500 text-sm py-10">Loading rankings...</p>
+    </div>
+  </main>
+
+  <script>
+    setTimeout(() => document.body.classList.remove('opacity-0'), 600);
+
+    async function loadLeaderboard() {
+      const res = await fetch('/api/leaderboard');
+      const combos = await res.json();
+      const box = document.getElementById('leaderboardContainer');
+
+      if (!combos || combos.length === 0) {
+        box.innerHTML = `
+          <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-10 text-center space-y-2">
+            <p class="text-slate-300 font-bold">No combos have been rated yet!</p>
+            <p class="text-xs text-slate-500">Jump into a match and click 👍 or 👎 on any Character + Power System build to put it on the board.</p>
+          </div>`;
+        return;
+      }
+
+      box.innerHTML = combos.map((item, i) => {
+        const net = item.up - item.down;
+        const rankBadge = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
+        const borderHighlight = i === 0 ? 'border-amber-400/70 bg-amber-500/5' : 'border-slate-800 bg-slate-900/90';
+
+        return `
+          <div class="${borderHighlight} border rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-lg">
+            <div class="flex items-start gap-4">
+              <div class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 font-mono font-black text-sm text-amber-400 shrink-0">
+                ${rankBadge}
+              </div>
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h2 class="text-lg font-black text-white">${item.charName}</h2>
+                  <span class="text-xs font-semibold text-slate-400">(${item.charForm} • ${item.verse})</span>
+                </div>
+                <p class="text-sm font-extrabold text-purple-400">+ ${item.sysName}</p>
+                <p class="text-xs text-slate-400">Created by <strong class="text-amber-300">${item.creator}</strong></p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3 self-end sm:self-center shrink-0">
+              <div class="text-right">
+                <span class="block text-[10px] uppercase font-bold text-slate-500">Net Score</span>
+                <span class="font-mono font-black text-xl ${net >= 0 ? 'text-emerald-400' : 'text-rose-400'}">
+                  ${net >= 0 ? '+' : ''}${net}
+                </span>
+              </div>
+              <div class="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-bold space-x-2">
+                <span class="text-emerald-400">👍 ${item.up}</span>
+                <span class="text-slate-600">|</span>
+                <span class="text-rose-400">👎 ${item.down}</span>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    loadLeaderboard();
+    // Auto-refresh rankings every 10 seconds while open
+    setInterval(loadLeaderboard, 10000);
+  </script>
+</body>
+</html>

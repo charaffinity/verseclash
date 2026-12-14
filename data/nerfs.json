@@ -1,0 +1,122 @@
+[
+  {
+    "id": "nerf_blindfolded",
+    "name": "Blindfolded & Ear-Plugged",
+    "severity": "Major",
+    "penalty": "Cannot see or hear anything—must rely strictly on danger sense, energy sensing, or blind luck."
+  },
+  {
+    "id": "nerf_one_arm",
+    "name": "Dominant Arm Tied Behind Back",
+    "severity": "Moderate",
+    "penalty": "Can only fight using their non-dominant hand/arm; two-handed weapons and hand-signs are unusable."
+  },
+  {
+    "id": "nerf_no_flight",
+    "name": "Grounded (Lead Boots)",
+    "severity": "Moderate",
+    "penalty": "Cannot fly, levitate, or jump higher than 3 feet off the ground."
+  },
+  {
+    "id": "nerf_pacifist_vow",
+    "name": "Cannot Throw the First Punch",
+    "severity": "Tactical",
+    "penalty": "Must stand completely still and let the opponent land one full hit before being allowed to attack or dodge."
+  },
+  {
+    "id": "nerf_glass_jaw",
+    "name": "Glass Cannon Durability",
+    "severity": "Major",
+    "penalty": "Keeps 100% of their offensive power and speed, but their physical durability is reduced to that of an ordinary human."
+  },
+  {
+    "id": "nerf_10_sec_lag",
+    "name": "3-Second Input Lag",
+    "severity": "Major",
+    "penalty": "Every time the character decides to move or attack, their body reacts 3 full seconds later."
+  },
+  {
+    "id": "nerf_monologue",
+    "name": "Compulsive Villain Monologuing",
+    "severity": "Tactical",
+    "penalty": "Must loudly explain every attack's mechanics and weaknesses out loud before using it."
+  },
+  {
+    "id": "nerf_1_percent_battery",
+    "name": "30-Second Stamina Battery",
+    "severity": "Major",
+    "penalty": "Has full power for 30 seconds, after which they collapse from total exhaustion."
+  },
+  {
+    "id": "nerf_no_ultimates",
+    "name": "Trump Card Sealed",
+    "severity": "Moderate",
+    "penalty": "Their #1 strongest signature attack, Domain, or Bankai is locked—must win using basic moves and their attached Power System."
+  },
+  {
+    "id": "nerf_friendly_fire",
+    "name": "Zero Recoil Immunity",
+    "severity": "Moderate",
+    "penalty": "Takes full physical damage from their own explosions, shockwaves, and elemental attacks."
+  },
+  {
+    "id": "nerf_sleepy",
+    "name": "Narcoleptic Drowsiness",
+    "severity": "Tactical",
+    "penalty": "Has a 50% chance to fall asleep for 5 seconds whenever there is a pause in combat."
+  },
+  {
+    "id": "nerf_stat_halved",
+    "name": "50% Weighted Training Gear",
+    "severity": "Moderate",
+    "penalty": "All physical speed, strength, and reaction times are cut strictly in half."
+  },
+  {
+    "id": "nerf_no_range",
+    "name": "Melee Only (Zero Projectiles)",
+    "severity": "Moderate",
+    "penalty": "Cannot fire energy blasts, arrows, slashes, or ranged attacks—every hit must be point-blank physical contact."
+  },
+  {
+    "id": "nerf_reverse_controls",
+    "name": "Inverted Spatial Senses",
+    "severity": "Major",
+    "penalty": "Left is right, up is down, and forward is backward for the entire match."
+  },
+  {
+    "id": "nerf_allergic_hax",
+    "name": "No Base Kit Powers (System Only)",
+    "severity": "Major",
+    "penalty": "Loses all supernatural powers from their Character Card—keeps only their physical body, IQ, and attached Power System."
+  },
+  {
+    "id": "nerf_protect_egg",
+    "name": "Carrying a Fragile Raw Egg",
+    "severity": "Tactical",
+    "penalty": "Must hold an unshielded raw egg in one hand—if the egg cracks, they lose immediately."
+  },
+  {
+    "id": "nerf_tunnel_vision",
+    "name": "Zero Peripheral Vision",
+    "severity": "Tactical",
+    "penalty": "Can only see directly straight ahead in a narrow tunnel; completely blind to flanks and attacks from behind."
+  },
+  {
+    "id": "nerf_honorable",
+    "name": "Strict Chivalry Code",
+    "severity": "Tactical",
+    "penalty": "Refuses to attack an opponent who is down, charging up, distracted, or unarmed."
+  },
+  {
+    "id": "nerf_loud_heartbeat",
+    "name": "Neon Beacon Aura",
+    "severity": "Minor",
+    "penalty": "Glows bright neon pink and emits loud siren noises, making stealth or hiding impossible."
+  },
+  {
+    "id": "nerf_amnesia",
+    "name": "Forgets Opponent Every 15 Seconds",
+    "severity": "Tactical",
+    "penalty": "Every 15 seconds, forgets why they are fighting and who their opponent is, resetting their battle strategy."
+  }
+]

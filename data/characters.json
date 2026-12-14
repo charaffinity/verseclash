@@ -1,0 +1,1836 @@
+[
+  {
+    "id": "dbs_goku",
+    "name": "Son Goku",
+    "form": "Mastered Ultra Instinct",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Son Goku",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
+    "kit": [
+      "Autonomous evasion & counterattacks",
+      "God Ki & Hakai energy projection",
+      "Rapid mid-battle Zenkai/combat adaptation"
+    ]
+  },
+  {
+    "id": "dbs_vegeta",
+    "name": "Vegeta",
+    "form": "Ultra Ego",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Vegeta",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
+    "kit": [
+      "Power scales higher the more damage he takes",
+      "God of Destruction Hakai erasure",
+      "Forced Spirit Fission energy separation"
+    ]
+  },
+  {
+    "id": "dbs_beerus",
+    "name": "Beerus",
+    "form": "God of Destruction",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Beerus",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76348-pGWrznfxgPIV.png",
+    "kit": [
+      "Absolute Hakai existence erasure",
+      "Incomplete Ultra Instinct reflexes",
+      "Nullifies massive cosmic energy blasts"
+    ]
+  },
+  {
+    "id": "dbs_jiren",
+    "name": "Jiren",
+    "form": "Full Power",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Jiren",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126257-nGjgbsnxZkUB.png",
+    "kit": [
+      "Overwhelming raw physical & Ki pressure",
+      "Glare shockwaves & barrier projection",
+      "Power transcends time-skip confinement"
+    ]
+  },
+  {
+    "id": "tensura_rimuru",
+    "name": "Rimuru Tempest",
+    "form": "True Dragon / Ciel",
+    "verse": "Tensura",
+    "tier": "A",
+    "anilistSearch": "Rimuru Tempest",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
+    "kit": [
+      "Turn Null (Nihility Collapse) energy",
+      "Ciel AI sub-mind auto-analysis & skill synthesis",
+      "Layered physical, elemental, and spiritual nullifications"
+    ]
+  },
+  {
+    "id": "tensura_guy",
+    "name": "Guy Crimson",
+    "form": "Demon Lord",
+    "verse": "Tensura",
+    "tier": "A",
+    "anilistSearch": "Guy Crimson",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b131048-uC7YdMAMSyzg.jpg",
+    "kit": [
+      "Lucifer Ultimate Skill (copies seen abilities)",
+      "World-class swordsmanship & time-stop movement",
+      "Primordial Demon regeneration & battle IQ"
+    ]
+  },
+  {
+    "id": "tensura_milim",
+    "name": "Milim Nava",
+    "form": "Stampede Mode",
+    "verse": "Tensura",
+    "tier": "A",
+    "anilistSearch": "Milim Nava",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png",
+    "kit": [
+      "Wrathful King Satanael (infinite magicule generation)",
+      "Drago Nova star-level annihilation blast",
+      "Dragonoid near-invulnerability"
+    ]
+  },
+  {
+    "id": "medaka_kumagawa",
+    "name": "Misogi Kumagawa",
+    "form": "All Fiction",
+    "verse": "Medaka Box",
+    "tier": "A",
+    "anilistSearch": "Misogi Kumagawa",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36753-qzgaZEaxSP4t.jpg",
+    "kit": [
+      "All Fiction (erases cause, effect, and concepts)",
+      "Book Maker (lowers opponent to his level)",
+      "Subconsciously self-sabotages true victory"
+    ]
+  },
+  {
+    "id": "medaka_ajimu",
+    "name": "Najimi Ajimu",
+    "form": "Not Equal",
+    "verse": "Medaka Box",
+    "tier": "A",
+    "anilistSearch": "Najimi Ajimu",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b43575-VVE1bVuKjZmo.png",
+    "kit": [
+      "Over 12 quadrillion distinct skills",
+      "Meta-awareness & fourth-wall observer status",
+      "Conceptual immortality across dimensions"
+    ]
+  },
+  {
+    "id": "medaka_kurokami",
+    "name": "Medaka Kurokami",
+    "form": "War God / The End",
+    "verse": "Medaka Box",
+    "tier": "A",
+    "anilistSearch": "Medaka Kurokami",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21794-S9E4W9TEgncA.png",
+    "kit": [
+      "The End (learns & masters any skill at 120% efficiency)",
+      "Plot-armor protagonist charisma & stat amps",
+      "Altered God Mode physical overdrive"
+    ]
+  },
+  {
+    "id": "seiya_seiya",
+    "name": "Pegasus Seiya",
+    "form": "God Cloth",
+    "verse": "Saint Seiya",
+    "tier": "A",
+    "anilistSearch": "Seiya",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141625-oYFYH78dmAkz.png",
+    "kit": [
+      "8th/9th Sense miracle cosmic scaling",
+      "Atomic-level destruction punches",
+      "Adapts to techniques seen once"
+    ]
+  },
+  {
+    "id": "seiya_saga",
+    "name": "Gemini Saga",
+    "form": "Gold Saint",
+    "verse": "Saint Seiya",
+    "tier": "A",
+    "anilistSearch": "Saga",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n127221-Wxg4xFtW4kaJ.png",
+    "kit": [
+      "Galaxian Explosion atomic force",
+      "Another Dimension spatial banishment",
+      "Genro Mao Ken mind-control strike"
+    ]
+  },
+  {
+    "id": "seiya_shaka",
+    "name": "Virgo Shaka",
+    "form": "Closest Man to God",
+    "verse": "Saint Seiya",
+    "tier": "A",
+    "anilistSearch": "Shaka",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+    "kit": [
+      "Tenbu Horin (strips all 6 senses + mind)",
+      "Kahn defensive barrier",
+      "Massive Cosmo stockpile released by opening eyes"
+    ]
+  },
+  {
+    "id": "ttgl_simon",
+    "name": "Simon",
+    "form": "Super Tengen Toppa Gurren Lagann",
+    "verse": "TTGL",
+    "tier": "A",
+    "anilistSearch": "Simon",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2257-jnalsdnIX1vN.jpg",
+    "kit": [
+      "Infinite Spiral Power willpower scaling",
+      "Probability-altering missiles (hits through shields)",
+      "Super-dimensional Giga Drill Break"
+    ]
+  },
+  {
+    "id": "ttgl_antispiral",
+    "name": "Anti-Spiral",
+    "form": "Collective Consciousness",
+    "verse": "TTGL",
+    "tier": "A",
+    "anilistSearch": "Anti-Spiral",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5115-Aph7LPvS4LvR.png",
+    "kit": [
+      "Multiversal Labyrinth perception trap",
+      "Infinity Big Bang Storm energy",
+      "Matches opponent's scale to inflict absolute despair"
+    ]
+  },
+  {
+    "id": "ttgl_kamina",
+    "name": "Kamina",
+    "form": "Team Dai-Gurren Leader",
+    "verse": "TTGL",
+    "tier": "C",
+    "anilistSearch": "Kamina",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png",
+    "kit": [
+      "Unbreakable Spiral charisma & morale boost",
+      "Reckless katana & Gurren piloting",
+      "Refuses logic to kick reason to the curb"
+    ]
+  },
+  {
+    "id": "sm_usagi",
+    "name": "Usagi Tsukino",
+    "form": "Eternal Sailor Moon",
+    "verse": "Sailor Moon",
+    "tier": "A",
+    "anilistSearch": "Usagi Tsukino",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2030-GQvVYPEYkXCy.jpg",
+    "kit": [
+      "Silver Crystal & Lambda cosmic restoration",
+      "Reality-rewriting purification waves",
+      "Immortality via Galaxy Cauldron connection"
+    ]
+  },
+  {
+    "id": "sm_galaxia",
+    "name": "Sailor Galaxia",
+    "form": "Chaos-Possessed",
+    "verse": "Sailor Moon",
+    "tier": "A",
+    "anilistSearch": "Sailor Galaxia",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4900-tZaavKaGHeMJ.jpg",
+    "kit": [
+      "Extracts targets' Star Seeds (souls) instantly",
+      "Galactica Super String energy blasts",
+      "Destroyed countless star systems"
+    ]
+  },
+  {
+    "id": "madoka_madoka",
+    "name": "Madoka Kaname",
+    "form": "Ultimate Madoka (Law of Cycles)",
+    "verse": "Madoka Magica",
+    "tier": "A",
+    "anilistSearch": "Madoka Kaname",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b37832-lzVj5IkUciLd.jpg",
+    "kit": [
+      "Omnipresent conceptual existence across timelines",
+      "Rewrites universal laws & erases curses",
+      "Arrows rain across all past and future worlds"
+    ]
+  },
+  {
+    "id": "madoka_homura",
+    "name": "Homura Akemi",
+    "form": "Devil Homura",
+    "verse": "Madoka Magica",
+    "tier": "A",
+    "anilistSearch": "Homura Akemi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b38005-T3NR8p2f021x.jpg",
+    "kit": [
+      "Memory & universe-rewriting labyrinth",
+      "Time stop & causality manipulation",
+      "Overpowers conceptual goddesses via sheer love/obsession"
+    ]
+  },
+  {
+    "id": "fate_gilgamesh",
+    "name": "Gilgamesh",
+    "form": "Alive / Enuma Elish",
+    "verse": "Fate Series",
+    "tier": "A",
+    "anilistSearch": "Gilgamesh",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png",
+    "kit": [
+      "Gate of Babylon (every prototype Noble Phantasm)",
+      "Ea (Anti-World reality-tearing sword)",
+      "Sha Naqba Imuru omniscience (often suppressed by arrogance)"
+    ]
+  },
+  {
+    "id": "fate_artoria",
+    "name": "Artoria Pendragon",
+    "form": "Unsealed Excalibur + Avalon",
+    "verse": "Fate Series",
+    "tier": "A",
+    "anilistSearch": "Artoria Pendragon",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png",
+    "kit": [
+      "Avalon (isolates user in an untouchable fairy dimension)",
+      "Excalibur planet-defending light blast",
+      "Instinct precognition & Magic Resistance"
+    ]
+  },
+  {
+    "id": "fate_ort",
+    "name": "ORT",
+    "form": "Ultimate One of the Oort Cloud",
+    "verse": "Fate Series",
+    "tier": "A",
+    "anilistSearch": "ORT",
+    "image": "https://nocookie.net",
+    "kit": [
+      "Crystal Valley environment overwriting",
+      "Absorbs and replicates abilities of anything it consumes",
+      "Lacks standard earthly concepts of death"
+    ]
+  },
+  {
+    "id": "tsukihime_arcueid",
+    "name": "Arcueid Brunestud",
+    "form": "Archetype: Earth",
+    "verse": "Tsukihime",
+    "tier": "A",
+    "anilistSearch": "Arcueid Brunestud",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2213-xqqwnMLn1Nqc.png",
+    "kit": [
+      "Marble Phantasm (probability-based nature warping)",
+      "Planet-backed stat backup scaling above foes",
+      "Event Storage dimensional compression"
+    ]
+  },
+  {
+    "id": "tsukihime_shiki",
+    "name": "Shiki Tohno",
+    "form": "Mystic Eyes of Death Perception",
+    "verse": "Tsukihime",
+    "tier": "B",
+    "anilistSearch": "Shiki Tohno",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2212-pgKYEq8gGCsY.jpg",
+    "kit": [
+      "Sees & cuts 'Lines of Death' to kill immortals/concepts",
+      "Nanaya assassin flash-step speed",
+      "Severe brain strain when overusing eyes"
+    ]
+  },
+  {
+    "id": "toaru_accelerator",
+    "name": "Accelerator",
+    "form": "Platinum Wings",
+    "verse": "Index / Railgun",
+    "tier": "A",
+    "anilistSearch": "Accelerator",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13917-160NVNDNgywA.png",
+    "kit": [
+      "Automatic vector reflection & manipulation",
+      "Remote vector control without physical touch",
+      "Tree of Clonoth abyssal calculation network"
+    ]
+  },
+  {
+    "id": "toaru_touma",
+    "name": "Kamijou Touma",
+    "form": "Imagine Breaker + Dragons",
+    "verse": "Index / Railgun",
+    "tier": "B",
+    "anilistSearch": "Touma Kamijou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13700-UidPPlVkGJLP.jpg",
+    "kit": [
+      "Right hand instantly negates any supernatural power",
+      "Precognition against abnormal attacks",
+      "Beyond Right Hand eldritch dragons if severed"
+    ]
+  },
+  {
+    "id": "toaru_othinus",
+    "name": "Othinus",
+    "form": "Complete Magic God",
+    "verse": "Index / Railgun",
+    "tier": "A",
+    "anilistSearch": "Othinus",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b122627-E74E3hGHtMKv.png",
+    "kit": [
+      "Gungnir lance destroys & recreates universe phases",
+      "Infinite reality manipulation",
+      "50/50 probability curse without Gungnir"
+    ]
+  },
+  {
+    "id": "bleach_yhwach",
+    "name": "Yhwach",
+    "form": "Soul King Absorbed",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Yhwach",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b68537-iUYuTUyHRJpf.png",
+    "kit": [
+      "The Almighty (sees & rewrites all possible futures)",
+      "Power nullification of any ability seen in the future",
+      "Sankt Altar power theft & Soul King reiatsu"
+    ]
+  },
+  {
+    "id": "bleach_ichigo",
+    "name": "Ichigo Kurosaki",
+    "form": "True Bankai / Horn of Salvation",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Ichigo Kurosaki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
+    "kit": [
+      "Gran Rey Cero + Getsuga Tenshou fusion",
+      "Hybrid Soul Reaper, Quincy, Hollow, Fullbringer stats",
+      "Immense spiritual pressure & flash-step speed"
+    ]
+  },
+  {
+    "id": "bleach_aizen",
+    "name": "Sosuke Aizen",
+    "form": "Muken / Hogyoku",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Sousuke Aizen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png",
+    "kit": [
+      "Kyoka Suigetsu total five-sense hypnosis (sight-based)",
+      "Hogyoku immortality & continuous evolution",
+      "Master-level Kido & crushing spiritual pressure"
+    ]
+  },
+  {
+    "id": "naruto_naruto",
+    "name": "Naruto Uzumaki",
+    "form": "Six Paths Sage Mode",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Naruto Uzumaki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
+    "kit": [
+      "Truth-Seeking Orbs (dust-level matter erasure)",
+      "Thousands of Shadow Clones & Tailed Beast Rasenshuriken",
+      "Danger sensing & Kurama chakra regeneration"
+    ]
+  },
+  {
+    "id": "naruto_sasuke",
+    "name": "Sasuke Uchiha",
+    "form": "Rinnegan / Six Paths",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Sasuke Uchiha",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png",
+    "kit": [
+      "Amenotejikara instant spatial position swapping",
+      "Perfect Susanoo & Indra's Arrow",
+      "Chibaku Tensei gravity sealing & genjutsu"
+    ]
+  },
+  {
+    "id": "naruto_madara",
+    "name": "Madara Uchiha",
+    "form": "Ten-Tails Jinchuriki (Dual Rinnegan)",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Madara Uchiha",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png",
+    "kit": [
+      "Invisible Limbo clones in a parallel dimension",
+      "Infinite Tsukuyomi global illusion",
+      "Near-immortal regeneration & Truth-Seeking Orbs"
+    ]
+  },
+  {
+    "id": "op_luffy",
+    "name": "Monkey D. Luffy",
+    "form": "Gear 5",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Monkey D. Luffy",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png",
+    "kit": [
+      "Toon-force rubber physics on body & environment",
+      "Future Sight Observation + Adv. Conqueror's Haki",
+      "Bajrang Gun island-sized fist; tires quickly"
+    ]
+  },
+  {
+    "id": "op_kaido",
+    "name": "Kaido",
+    "form": "Hybrid / Flame Drum Dragon",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Kaidou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90112-KVRcvbKBKLxY.png",
+    "kit": [
+      "Mythical Azure Dragon durability & elemental breath",
+      "Thunder Bagua speed blitzes with Adv. Conqueror's",
+      "Refuses to dodge attacks out of pride"
+    ]
+  },
+  {
+    "id": "op_law",
+    "name": "Trafalgar D. Water Law",
+    "form": "Awakened Ope Ope no Mi",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Trafalgar Law",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg",
+    "kit": [
+      "ROOM spatial teleportation & object swapping",
+      "Shock Wille / Puncture Wille internal durability bypass",
+      "High stamina drain on Awakening"
+    ]
+  },
+  {
+    "id": "op_zoro",
+    "name": "Roronoa Zoro",
+    "form": "King of Hell (Three-Sword Style)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Roronoa Zoro",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
+    "kit": [
+      "Enma Advanced Conqueror's Haki slashing",
+      "Nine-Sword Style: Ashura blitz",
+      "Zero sense of direction (can get lost mid-fight)"
+    ]
+  },
+  {
+    "id": "op_garp",
+    "name": "Monkey D. Garp",
+    "form": "Prime / Hachinosu",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Garp Monkey D.",
+    "image": "https://anilist.co",
+    "kit": [
+      "Galaxy Impact pure Haki shockwave punches",
+      "Zero Devil Fruit reliance (immune to sea/fruit nerfs)",
+      "Relentless brawler speed & Conqueror's Haki"
+    ]
+  },
+  {
+    "id": "ror_adam",
+    "name": "Adam",
+    "form": "Father of Humanity",
+    "verse": "Record of Ragnarok",
+    "tier": "B",
+    "anilistSearch": "Adam",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b140637-jTJb40wOjsPs.png",
+    "kit": [
+      "Eyes of the Lord (auto-copies & counters any technique)",
+      "Matched Fist That Surpassed Time",
+      "Nervous system overheats under prolonged barrage"
+    ]
+  },
+  {
+    "id": "ror_zeus",
+    "name": "Zeus",
+    "form": "Adamas Form",
+    "verse": "Record of Ragnarok",
+    "tier": "B",
+    "anilistSearch": "Zeus",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b140640-w78CFviA9DNm.png",
+    "kit": [
+      "Fist That Surpassed Time (0.00000000...1s strike)",
+      "True God's Right one-hit-kill compressed punches",
+      "Adamas form burns out his body after several minutes"
+    ]
+  },
+  {
+    "id": "ror_buddha",
+    "name": "Buddha",
+    "form": "Enlightened One / Nirvana Sword",
+    "verse": "Record of Ragnarok",
+    "tier": "B",
+    "anilistSearch": "Buddha",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b175945-3xQ22gud0QfO.jpg",
+    "kit": [
+      "Pure Enlightenment Eight Consciousness (sees soul intent before movement)",
+      "Six Realms emotion-shifting staff",
+      "Weakened if opponent has zero soul or pure darkness"
+    ]
+  },
+  {
+    "id": "sl_jinwoo",
+    "name": "Sung Jinwoo",
+    "form": "Shadow Monarch",
+    "verse": "Solo Leveling",
+    "tier": "B",
+    "anilistSearch": "Jin-Woo Sung",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png",
+    "kit": [
+      "Millions of regenerating Shadow Soldiers (Bellion, Beru, Igris)",
+      "Ruler's Authority telekinesis & Shadow Exchange teleport",
+      "Domain of the Monarch stat boost"
+    ]
+  },
+  {
+    "id": "sl_antares",
+    "name": "Antares",
+    "form": "Monarch of Destruction",
+    "verse": "Solo Leveling",
+    "tier": "B",
+    "anilistSearch": "Antares",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b253680-bwoS2mJpmKGN.png",
+    "kit": [
+      "Breath of Destruction (erases Shadow Soldiers permanently)",
+      "Spiritual Body Manifestation dragon form",
+      "Overwhelming physical & mana dominance"
+    ]
+  },
+  {
+    "id": "ff_shinra",
+    "name": "Shinra Kusakabe",
+    "form": "Shinrabanshoman",
+    "verse": "Fire Force",
+    "tier": "A",
+    "anilistSearch": "Shinra Kusakabe",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n120462-oSWdz2MhkbDE.png",
+    "kit": [
+      "Rewrites planetary laws, death, and concepts at will",
+      "Light-speed & time-reversal kicks via Adolla",
+      "Soul resonance god-fusion state"
+    ]
+  },
+  {
+    "id": "ff_arthur",
+    "name": "Arthur Boyle",
+    "form": "Knight King (Dragon Fight)",
+    "verse": "Fire Force",
+    "tier": "B",
+    "anilistSearch": "Arthur Boyle",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png",
+    "kit": [
+      "Excalibur plasma blade scales directly with his knightly delusions",
+      "Can breathe & fight in outer space if he believes he can",
+      "Drops to normal human stats if delusion breaks"
+    ]
+  },
+  {
+    "id": "ff_benimaru",
+    "name": "Benimaru Shinmon",
+    "form": "Strongest Fire Soldier",
+    "verse": "Fire Force",
+    "tier": "B",
+    "anilistSearch": "Benimaru Shinmon",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130848-AuuIm6GR8ody.jpg",
+    "kit": [
+      "Hybrid 2nd & 3rd Gen pyrokinesis (controls all external flames)",
+      "Nichirin planetary-scale crimson moon slash",
+      "Hysterical Strength martial arts mastery"
+    ]
+  },
+  {
+    "id": "opm_saitama",
+    "name": "Saitama",
+    "form": "Serious Mode",
+    "verse": "One Punch Man",
+    "tier": "B",
+    "anilistSearch": "Saitama",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b73935-ON5d0mAcrItd.jpg",
+    "kit": [
+      "Exponential mid-fight stat growth curve",
+      "Serious Sneeze / Table Flip / Zero Punch causality reversal",
+      "Frequently holds back or gets distracted by sales"
+    ]
+  },
+  {
+    "id": "opm_garou",
+    "name": "Garou",
+    "form": "Cosmic Fear Mode",
+    "verse": "One Punch Man",
+    "tier": "B",
+    "anilistSearch": "Garou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png",
+    "kit": [
+      "Mode: Copy (copies opponent's exact power & techniques)",
+      "Nuclear Fission punches & Gamma Ray Burst",
+      "Passive lethal cosmic radiation aura"
+    ]
+  },
+  {
+    "id": "opm_tatsumaki",
+    "name": "Tatsumaki",
+    "form": "Full Power Esper",
+    "verse": "One Punch Man",
+    "tier": "B",
+    "anilistSearch": "Tatsumaki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81929-WPVp2LQoWgkc.png",
+    "kit": [
+      "Continental-scale telekinetic twisting & meteor pulls",
+      "Automatic psychic barrier",
+      "Internal aura twisting bypasses external armor"
+    ]
+  },
+  {
+    "id": "jojo_giorno",
+    "name": "Giorno Giovanna",
+    "form": "Gold Experience Requiem",
+    "verse": "JoJo (All Parts)",
+    "tier": "B",
+    "anilistSearch": "Giorno Giovanna",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10529-AloL8jjZwjsg.png",
+    "kit": [
+      "Return to Zero (resets opponent's actions & willpower to zero)",
+      "Infinite death loop on kill",
+      "Autonomous Stand protection even outside time"
+    ]
+  },
+  {
+    "id": "jojo_johnny",
+    "name": "Johnny Joestar",
+    "form": "Tusk Act 4",
+    "verse": "JoJo (All Parts)",
+    "tier": "B",
+    "anilistSearch": "Johnny Joestar",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg",
+    "kit": [
+      "Infinite Rotation nail bullets pierce dimensional barriers",
+      "Effect persists across universes until reversed",
+      "Requires Golden Rectangle / horse momentum"
+    ]
+  },
+  {
+    "id": "jojo_wou",
+    "name": "Tooru",
+    "form": "Wonder of U",
+    "verse": "JoJo (All Parts)",
+    "tier": "B",
+    "anilistSearch": "Tooru",
+    "image": "https://anilist.co",
+    "kit": [
+      "Automatic lethal Calamity triggers on anyone who 'pursues' him",
+      "Ordinary raindrops/objects hit with fatal force",
+      "Vulnerable to attacks that 'do not exist' in logic"
+    ]
+  },
+  {
+    "id": "gintama_gintoki",
+    "name": "Gintoki Sakata",
+    "form": "White Yaksha / Parody Mode",
+    "verse": "Gintama",
+    "tier": "C",
+    "anilistSearch": "Gintoki Sakata",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b672-cP5VPriN67xJ.png",
+    "kit": [
+      "Fourth-wall breaks & gag-manga survivability",
+      "Master swordsman with unbreakable Lake Toya wooden sword",
+      "Uses parody techniques (Kamehameha/Bankai) poorly"
+    ]
+  },
+  {
+    "id": "gintama_kagura",
+    "name": "Kagura",
+    "form": "Yato Blood Awakened",
+    "verse": "Gintama",
+    "tier": "C",
+    "anilistSearch": "Kagura",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b674-w8wCh0A5Qa8R.png",
+    "kit": [
+      "Superhuman Yato strength & bullet-catching reflexes",
+      "Bulletproof machine-gun umbrella",
+      "Weak to sunlight & loses control in Yato frenzy"
+    ]
+  },
+  {
+    "id": "gintama_utsuro",
+    "name": "Utsuro",
+    "form": "Altana Immortal",
+    "verse": "Gintama",
+    "tier": "B",
+    "anilistSearch": "Utsuro",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124135-mZnw6155FOZ7.png",
+    "kit": [
+      "Instant regeneration from decapitation or dismemberment",
+      "500+ years of lethal sword mastery",
+      "Draws immortality from planetary Altana veins"
+    ]
+  },
+  {
+    "id": "ygo_yami",
+    "name": "Yami Yugi (Atem)",
+    "form": "Pharaoh / King of Games",
+    "verse": "Yu-Gi-Oh",
+    "tier": "C",
+    "anilistSearch": "Yami Yuugi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1375-J4lAw8j1ICi1.png",
+    "kit": [
+      "Initiates binding Shadow Games with soul Penalty Games",
+      "Heart of the Cards fate-manipulation draw",
+      "Summons Egyptian Gods & Exodia"
+    ]
+  },
+  {
+    "id": "ygo_kaiba",
+    "name": "Seto Kaiba",
+    "form": "CEO / Obelisk",
+    "verse": "Yu-Gi-Oh",
+    "tier": "C",
+    "anilistSearch": "Seto Kaiba",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1378-PVWGuLucDP44.jpg",
+    "kit": [
+      "Screws the rules with sheer ego and billionaire tech",
+      "Summons Blue-Eyes Ultimate Dragon & Obelisk",
+      "Refuses to believe in magic even while using it"
+    ]
+  },
+  {
+    "id": "sao_kirito",
+    "name": "Kirito",
+    "form": "Star King (Alicization)",
+    "verse": "Sword Art Online Alicization",
+    "tier": "C",
+    "anilistSearch": "Kazuto Kirigaya",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
+    "kit": [
+      "Incarnation willpower reality-overwriting",
+      "Night Sky Sword & Blue Rose Sword Release Recollection",
+      "Absorbs spatial resources to fire cosmic-scale slashes"
+    ]
+  },
+  {
+    "id": "sao_bercouli",
+    "name": "Bercouli Synthesis One",
+    "form": "Integrity Knight Commander",
+    "verse": "Sword Art Online Alicization",
+    "tier": "C",
+    "anilistSearch": "Bercouli",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126740-BQk6zlwPE7Kn.png",
+    "kit": [
+      "Time-Splitting Sword (cuts past/future timeline traces)",
+      "Urushi invisible memory-cut slashes",
+      "Veteran battle instincts & dragon mount"
+    ]
+  },
+  {
+    "id": "mob_mob",
+    "name": "Shigeo Kageyama (Mob)",
+    "form": "???% Mode",
+    "verse": "Mob Psycho 100",
+    "tier": "C",
+    "anilistSearch": "Shigeo Kageyama",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png",
+    "kit": [
+      "Unconsciously absorbs & redirects all surrounding energy",
+      "City-level telekinetic gravity & barrier crushing",
+      "Refuses to hurt humans when conscious"
+    ]
+  },
+  {
+    "id": "mob_reigen",
+    "name": "Arataka Reigen",
+    "form": "1000% Gratitude / Con Artist",
+    "verse": "Mob Psycho 100",
+    "tier": "C",
+    "anilistSearch": "Arataka Reigen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89334-OPj1hCzvrt7X.png",
+    "kit": [
+      "Self-Defense Rush & Salt Splash",
+      "Master-level gaslighting & talking enemies out of fighting",
+      "Zero actual psychic powers"
+    ]
+  },
+  {
+    "id": "umi_featherine",
+    "name": "Featherine Augustus Aurora",
+    "form": "Witch of Theatergoing",
+    "verse": "Umineko / Higurashi",
+    "tier": "A",
+    "anilistSearch": "Featherine Augustus Aurora",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n36061-0Pr9tBvCqIWh.png",
+    "kit": [
+      "Edits reality & character fates like a scriptwriter",
+      "Exists on a higher narrative layer",
+      "Memory device horn is her sole vulnerability"
+    ]
+  },
+  {
+    "id": "umi_battler",
+    "name": "Battler Ushiromiya",
+    "form": "Endless Sorcerer / Territory Lord",
+    "verse": "Umineko / Higurashi",
+    "tier": "A",
+    "anilistSearch": "Battler Ushiromiya",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n14040-o1st9jZsCZcN.jpg",
+    "kit": [
+      "Red & Blue Truth debate blades",
+      "Endless Nine (total immunity to magic via sheer denial)",
+      "Golden Longsword conceptual strike"
+    ]
+  },
+  {
+    "id": "umi_bernkastel",
+    "name": "Bernkastel",
+    "form": "Witch of Miracles",
+    "verse": "Umineko / Higurashi",
+    "tier": "A",
+    "anilistSearch": "Bernkastel",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n11840-VWgfpuaeRXvh.png",
+    "kit": [
+      "Forces any non-zero probability miracle to occur",
+      "Summons millions of fragment-eating cats",
+      "Sadistic meta-world strategist"
+    ]
+  },
+  {
+    "id": "saiki_saiki",
+    "name": "Kusuo Saiki",
+    "form": "Limiter Removed",
+    "verse": "Saiki K.",
+    "tier": "A",
+    "anilistSearch": "Kusuo Saiki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png",
+    "kit": [
+      "Passive planetary mind-control & reality warping",
+      "Time travel, petrification gaze, & instant teleportation",
+      "Just wants to go home and eat coffee jelly"
+    ]
+  },
+  {
+    "id": "saiki_nendo",
+    "name": "Riki Nendou",
+    "form": "Empty-Headed Buddy",
+    "verse": "Saiki K.",
+    "tier": "C",
+    "anilistSearch": "Riki Nendou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90108-BJYQbUaMLS7G.png",
+    "kit": [
+      "100% immune to telepathy/mind-reading (zero brainwaves)",
+      "Surprisingly peak athletic durability",
+      "Accidentally ruins complex enemy plans via stupidity"
+    ]
+  },
+  {
+    "id": "csm_pochita",
+    "name": "Pochita",
+    "form": "Hero of Hell (True Chainsaw Devil)",
+    "verse": "Chainsaw Man",
+    "tier": "B",
+    "anilistSearch": "Pochita",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b170266-bBXPkNJnd3mg.png",
+    "kit": [
+      "Erases concepts from history & memory by eating their Devil",
+      "Regenerates from a single heart from space",
+      "Blinding chainsaw blitz speed"
+    ]
+  },
+  {
+    "id": "csm_makima",
+    "name": "Makima",
+    "form": "Control Devil",
+    "verse": "Chainsaw Man",
+    "tier": "B",
+    "anilistSearch": "Makima",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png",
+    "kit": [
+      "Prime Minister contract transfers fatal damage to random citizens",
+      "Controls anyone she views as inferior",
+      "Bang invisible force blasts & chained devil contracts"
+    ]
+  },
+  {
+    "id": "csm_darkness",
+    "name": "Darkness Devil",
+    "form": "Primal Fear",
+    "verse": "Chainsaw Man",
+    "tier": "B",
+    "anilistSearch": "Darkness Devil",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b212321-sReZKv8a1zaL.png",
+    "kit": [
+      "Instant limb dismemberment & internal bleeding by pointing",
+      "Total darkness barrier & immortality in the dark",
+      "Never experienced death"
+    ]
+  },
+  {
+    "id": "hxh_meruem",
+    "name": "Meruem",
+    "form": "Post-Rose",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "B",
+    "anilistSearch": "Meruem",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png",
+    "kit": [
+      "Aura Synthesis (gains power of eaten Nen users)",
+      "Photon En teleport-speed tracking & Rage Blast",
+      "Supercomputer-level tactical pattern recognition"
+    ]
+  },
+  {
+    "id": "hxh_netero",
+    "name": "Isaac Netero",
+    "form": "100-Type Guanyin Bodhisattva",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "B",
+    "anilistSearch": "Isaac Netero",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
+    "kit": [
+      "Hypersonic prayer motion faster than sound",
+      "100-Type golden statue palm barrages & Zero Hand",
+      "Poor Man's Rose nuclear poison contingency"
+    ]
+  },
+  {
+    "id": "hxh_hisoka",
+    "name": "Hisoka Morow",
+    "form": "Post-Mortem Nen",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "C",
+    "anilistSearch": "Hisoka Morow",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
+    "kit": [
+      "Bungee Gum (possesses properties of both rubber and gum)",
+      "Texture Surprise visual illusion cloth",
+      "Unpredictable psychological battle-lust"
+    ]
+  },
+  {
+    "id": "hxh_chrollo",
+    "name": "Chrollo Lucilfer",
+    "form": "Skill Hunter (Double Face)",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "C",
+    "anilistSearch": "Chrollo Lucilfer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
+    "kit": [
+      "Combines multiple stolen Nen abilities simultaneously",
+      "Sun and Moon explosive seals + Black Voice puppets",
+      "Prep-time mastermind strategist"
+    ]
+  },
+  {
+    "id": "hxh_killua",
+    "name": "Killua Zoldyck",
+    "form": "Godspeed (Whirlwind)",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "C",
+    "anilistSearch": "Killua Zoldyck",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
+    "kit": [
+      "Whirlwind auto-reflexes bypass brain reaction time",
+      "Lightning-speed movement & paralysis shocks",
+      "Short battery life before needing recharge"
+    ]
+  },
+  {
+    "id": "hxh_kurapika",
+    "name": "Kurapika",
+    "form": "Emperor Time / Chains",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "C",
+    "anilistSearch": "Kurapika",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
+    "kit": [
+      "Emperor Time (100% mastery in all Nen categories)",
+      "Judgment Chain heart-stake & Steal Chain",
+      "Burns 1 hour of lifespan per second active"
+    ]
+  },
+  {
+    "id": "klk_ryuko",
+    "name": "Ryuko Matoi",
+    "form": "Senketsu Kisaragi",
+    "verse": "Kill la Kill",
+    "tier": "B",
+    "anilistSearch": "Ryuuko Matoi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b83797-ix0Cl5OMfV22.png",
+    "kit": [
+      "Life Fiber instant regeneration (unless cut from both sides)",
+      "Rending Scissors severance & flight",
+      "Scales rapidly with blood & fighting spirit"
+    ]
+  },
+  {
+    "id": "klk_satsuki",
+    "name": "Satsuki Kiryuin",
+    "form": "Junketsu",
+    "verse": "Kill la Kill",
+    "tier": "B",
+    "anilistSearch": "Satsuki Kiryuuin",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b83799-oPxSwMA9XAvu.png",
+    "kit": [
+      "Overpowers Kamui parasitic drain via sheer willpower",
+      "Bakuzan shockwave swordsmanship",
+      "Tactical commander presence"
+    ]
+  },
+  {
+    "id": "jjk_gojo",
+    "name": "Satoru Gojo",
+    "form": "Shinjuku Showdown",
+    "verse": "Jujutsu Kaisen",
+    "tier": "B",
+    "anilistSearch": "Satoru Gojou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+    "kit": [
+      "Limitless Infinity passive spatial barrier",
+      "Unlimited Void Domain (infinite info brain overload)",
+      "Hollow Purple imaginary mass & Six Eyes efficiency"
+    ]
+  },
+  {
+    "id": "jjk_sukuna",
+    "name": "Ryomen Sukuna",
+    "form": "True Form / Heian Era",
+    "verse": "Jujutsu Kaisen",
+    "tier": "B",
+    "anilistSearch": "Ryoumen Sukuna",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
+    "kit": [
+      "World-Cutting Slash (cuts space itself, bypassing shields)",
+      "Malevolent Shrine open-barrier slashing domain",
+      "4-arm hand-sign chanting + Reverse Cursed Technique"
+    ]
+  },
+  {
+    "id": "jjk_todo",
+    "name": "Aoi Todo",
+    "form": "Vibraslap Boogie Woogie",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Aoi Toudo",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png",
+    "kit": [
+      "Boogie Woogie swaps positions 50 times per second",
+      "530,000 IQ delusion-fueled tactical instincts",
+      "Black Flash heavy brawler strikes"
+    ]
+  },
+  {
+    "id": "jjk_jogo",
+    "name": "Jogo",
+    "form": "Disaster Flames",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Jougo",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b156991-niYjdp9CxO4w.png",
+    "kit": [
+      "Maximum: Meteor & volcanic magma eruptions",
+      "Coffin of the Iron Mountain burning domain",
+      "Glass cannon (high speed & firepower, low durability)"
+    ]
+  },
+  {
+    "id": "jjk_yuji",
+    "name": "Yuji Itadori",
+    "form": "Shinjuku Awakening",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Yuuji Itadori",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
+    "kit": [
+      "Soul-splitting Dismantle & Black Flash spam",
+      "Blood Manipulation + Reverse Cursed Technique healing",
+      "Superhuman base body & unbreakable willpower"
+    ]
+  },
+  {
+    "id": "jjk_megumi",
+    "name": "Megumi Fushiguro",
+    "form": "Ten Shadows Technique",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Megumi Fushiguro",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
+    "kit": [
+      "Summons Eight-Handled Sword Divergent Sila Divine General Mahoraga",
+      "Chimera Shadow Garden shadow cloning & storage",
+      "Frequently threatens mutual-suicide summon"
+    ]
+  },
+  {
+    "id": "ds_yoriichi",
+    "name": "Yoriichi Tsugikuni",
+    "form": "Sun Breathing / Transparent World",
+    "verse": "Demon Slayer",
+    "tier": "C",
+    "anilistSearch": "Yoriichi Tsugikuni",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b149220-OuBk7B3O6WD6.jpg",
+    "kit": [
+      "13th Form Sun Breathing continuous cellular burn",
+      "Transparent World X-ray muscle/intent prediction",
+      "Selfless State (zero fighting spirit to sense)"
+    ]
+  },
+  {
+    "id": "ds_muzan",
+    "name": "Muzan Kibutsuji",
+    "form": "Final Form",
+    "verse": "Demon Slayer",
+    "tier": "C",
+    "anilistSearch": "Muzan Kibutsuji",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
+    "kit": [
+      "Instant cellular regeneration & flesh-whip blitzes",
+      "Cell-destroying demon blood injection",
+      "Instantly disintegrates in direct sunlight"
+    ]
+  },
+  {
+    "id": "ds_tanjiro",
+    "name": "Tanjiro Kamado",
+    "form": "Demon Slayer Mark / Hinokami Kagura",
+    "verse": "Demon Slayer",
+    "tier": "C",
+    "anilistSearch": "Tanjirou Kamado",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
+    "kit": [
+      "Sun Breathing + Transparent World + Selfless State",
+      "Heightened sense of smell detects 'Opening Thread'",
+      "Peak human stamina limits"
+    ]
+  },
+  {
+    "id": "dn_light",
+    "name": "Light Yagami",
+    "form": "Kira (With Death Note)",
+    "verse": "Death Note",
+    "tier": "C",
+    "anilistSearch": "Light Yagami",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png",
+    "kit": [
+      "Starts with the Death Note (kills humans via name + face)",
+      "Manipulative genius & mind-game traps",
+      "Normal human physicals; god-complex arrogance"
+    ]
+  },
+  {
+    "id": "dn_l",
+    "name": "L Lawliet",
+    "form": "World's Greatest Detective",
+    "verse": "Death Note",
+    "tier": "C",
+    "anilistSearch": "L Lawliet",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
+    "kit": [
+      "Hidden true name (immune to name-based death hax)",
+      "Global intelligence network & deductive traps",
+      "Knows Capoeira martial arts; zero supernatural powers"
+    ]
+  },
+  {
+    "id": "dbs_broly",
+    "name": "Broly",
+    "form": "Legendary Super Saiyan (Full Power)",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Broly",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4945-iE59qIP7TxPu.png",
+    "kit": [
+      "Exponential mid-battle power & adaptation growth",
+      "Dimension-shattering energy clashes",
+      "Berserker rage state (zero tactical restraint)"
+    ]
+  },
+  {
+    "id": "dbs_zamasu",
+    "name": "Fused Zamasu",
+    "form": "Infinite / Astral Zamasu",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Zamasu",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/126882-NQ14AE5TZCCr.jpg",
+    "kit": [
+      "Absolute Potara immortality & regeneration",
+      "Merges with the universe timeline upon body destruction",
+      "Divine wrath energy blades & Lightning of Absolution"
+    ]
+  },
+  {
+    "id": "tensura_velzard",
+    "name": "Velzard",
+    "form": "White Ice Dragon",
+    "verse": "Tensura",
+    "tier": "A",
+    "anilistSearch": "Velzard",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b215593-oIJkitP71gCQ.png",
+    "kit": [
+      "Patience King Gabriel (halting/decelerating all motion & energy)",
+      "True Dragon immortality & absolute zero aura",
+      "Effortlessly suppresses Guy Crimson"
+    ]
+  },
+  {
+    "id": "fate_void_shiki",
+    "name": "Ryougi Shiki",
+    "form": "Void Shiki (Root Connection)",
+    "verse": "Fate / Kara no Kyoukai",
+    "tier": "A",
+    "anilistSearch": "Shiki Ryougi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3105-lI0m8vJ3JQK1.png",
+    "kit": [
+      "Direct avatar of the Swirl of the Root (Akasha)",
+      "Mystic Eyes of Death Perception cuts concepts & reality",
+      "Extremely apathetic and rarely exerts full authority"
+    ]
+  },
+  {
+    "id": "seiya_hades",
+    "name": "Hades",
+    "form": "True Mythological Body",
+    "verse": "Saint Seiya",
+    "tier": "A",
+    "anilistSearch": "Hades",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127543-eiGF28B6adis.jpg",
+    "kit": [
+      "Greatest Eclipse planetary alignment telekinesis",
+      "Soul-destroying divine sword",
+      "9th Sense god-tier Cosmo & immortality"
+    ]
+  },
+  {
+    "id": "sm_cosmos",
+    "name": "Sailor Cosmos",
+    "form": "Ultimate Future Form",
+    "verse": "Sailor Moon",
+    "tier": "A",
+    "anilistSearch": "Sailor Cosmos",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11901-4UDeosMfHlPU.jpg",
+    "kit": [
+      "Full mastery of the Galaxy Cauldron & Lambda Power",
+      "Conceptual reincarnation across infinite timelines",
+      "Pacifist reluctance until pushed to the brink"
+    ]
+  },
+  {
+    "id": "toaru_aleister",
+    "name": "Aleister Crowley",
+    "form": "Blasting Rod / Big Bang Bomb",
+    "verse": "Index / Railgun",
+    "tier": "A",
+    "anilistSearch": "Aleister Crowley",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32085-fRkgbuZL0oLc.jpg",
+    "kit": [
+      "Blasting Rod multiplies spell output 10x based on enemy expectations",
+      "Spiritual Tripping invisible conceptual attacks",
+      "Billions of parallel-possibility clones"
+    ]
+  },
+  {
+    "id": "umi_lambdadelta",
+    "name": "Lambdadelta",
+    "form": "Witch of Certainty",
+    "verse": "Umineko / Higurashi",
+    "tier": "A",
+    "anilistSearch": "Lambdadelta",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10196-4kHXRJipznrx.png",
+    "kit": [
+      "Guarantees any effort-backed outcome with absolute certainty",
+      "Throws conceptual supernovas & candy black holes",
+      "Meta-layer narrative manipulation"
+    ]
+  },
+  {
+    "id": "bleach_kenpachi",
+    "name": "Kenpachi Zaraki",
+    "form": "Bankai (Oni Form)",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Kenpachi Zaraki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg",
+    "kit": [
+      "Cuts through outer space, meteors, and conceptual constructs",
+      "Removes eyepatch to unleash monstrous Reiatsu",
+      "Zero kido/hax—pure instinctual melee brawling"
+    ]
+  },
+  {
+    "id": "bleach_yamamoto",
+    "name": "Genryusai Yamamoto",
+    "form": "Zanka no Tachi (Bankai)",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Genryuusai Shigekuni Yamamoto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5726-mO7kc8Abka9J.jpg",
+    "kit": [
+      "15-million-degree sun armor erases anything on contact",
+      "Zanka no Tachi South summons a trillion scorched skeletons",
+      "Slowly incinerates the entire realm if kept active"
+    ]
+  },
+  {
+    "id": "naruto_itachi",
+    "name": "Itachi Uchiha",
+    "form": "Edo Tensei (Healthy)",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Itachi Uchiha",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
+    "kit": [
+      "Tsukuyomi 72-hour mental torture in 1 picosecond",
+      "Susanoo with Totsuka Blade (instant soul seal) & Yata Mirror",
+      "Izanami infinite deterministic loop"
+    ]
+  },
+  {
+    "id": "naruto_minato",
+    "name": "Minato Namikaze",
+    "form": "KCM2 / Edo Hokage",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Minato Namikaze",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png",
+    "kit": [
+      "Flying Raijin instant teleportation across marked kunai",
+      "Guiding Thunder spatial barrier teleports enemy blasts away",
+      "Kurama Chakra Mode speed & Sage Mode sensing"
+    ]
+  },
+  {
+    "id": "op_shanks",
+    "name": "Shanks",
+    "form": "Red-Haired Emperor",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Shanks",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png",
+    "kit": [
+      "10-second Future Sight + Observation Killing (blinds enemy precog)",
+      "Divine Departure Adv. Conqueror's Haki shockwave",
+      "One-armed swordsman with zero Devil Fruit weaknesses"
+    ]
+  },
+  {
+    "id": "opm_blast",
+    "name": "Blast",
+    "form": "S-Class Rank 1 Hero",
+    "verse": "One Punch Man",
+    "tier": "B",
+    "anilistSearch": "Blast",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b206581-ZM04yuuteENl.png",
+    "kit": [
+      "Hyperspace Gates teleport & redirect cosmic blasts",
+      "Gravity Knuckle dimensional punches",
+      "Speed scales with Cosmic Fear Garou"
+    ]
+  },
+  {
+    "id": "jojo_dio",
+    "name": "DIO",
+    "form": "Awakened / The World",
+    "verse": "JoJo (All Parts)",
+    "tier": "B",
+    "anilistSearch": "Dio Brando",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4004-w0OtWuvjhftG.png",
+    "kit": [
+      "9-second absolute Time Stop + Road Roller / knife barrages",
+      "Vampire regeneration & Space Ripper Stingy Eyes",
+      "Disintegrates in direct sunlight; extreme god-complex"
+    ]
+  },
+  {
+    "id": "bc_asta",
+    "name": "Asta",
+    "form": "True Devil Union",
+    "verse": "Black Clover",
+    "tier": "B",
+    "anilistSearch": "Asta",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b123285-tKijiuQErDS0.png",
+    "kit": [
+      "Anti-Magic swords erase & nullify magic/energy on contact",
+      "Zetten spatial-cleaving slash + Ki danger prediction",
+      "5-minute Devil Union time limit"
+    ]
+  },
+  {
+    "id": "jojo_joseph",
+    "name": "Joseph Joestar",
+    "form": "Prime Battle Tendency",
+    "verse": "JoJo (All Parts)",
+    "tier": "C",
+    "anilistSearch": "Joseph Joestar",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+    "kit": [
+      "'Your next line is...' psychological prediction & bluffing",
+      "Hamon ripple conduction & Hermit Purple",
+      "Weaponized dumb luck & Secret Joestar Technique (running away)"
+    ]
+  },
+  {
+    "id": "fma_roy",
+    "name": "Roy Mustang",
+    "form": "Flame Alchemist",
+    "verse": "Fullmetal Alchemist",
+    "tier": "C",
+    "anilistSearch": "Roy Mustang",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png",
+    "kit": [
+      "Pinpoint oxygen-density ignition snaps (boils eyes/targets)",
+      "High-explosive firestorms at range",
+      "Completely useless in rain or if ignition gloves get wet"
+    ]
+  },
+  {
+    "id": "cg_lelouch",
+    "name": "Lelouch vi Britannia",
+    "form": "Zero (Geass + Shinkiro Knightmare)",
+    "verse": "Code Geass",
+    "tier": "C",
+    "anilistSearch": "Lelouch Lamperouge",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png",
+    "kit": [
+      "Absolute Obedience Geass (one-time eye-contact command)",
+      "Shinkiro mecha with Absolute Defense hex-shield",
+      "Terrible physical stamina outside his mecha"
+    ]
+  },
+  {
+    "id": "uu_andy",
+    "name": "Andy",
+    "form": "Undead (Victor Unleashed)",
+    "verse": "Undead Unluck",
+    "tier": "C",
+    "anilistSearch": "Andy",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b158749-W1XmNGmRJphS.png",
+    "kit": [
+      "Negates any personal concept of death (regenerates from single drop of blood)",
+      "Parts Bullet pressurized blood-jet propulsion & soul bullets",
+      "Cannot die even if he wants to"
+    ]
+  },
+  {
+    "id": "aot_levi",
+    "name": "Levi Ackerman",
+    "form": "Humanity's Strongest Soldier",
+    "verse": "Attack on Titan",
+    "tier": "C",
+    "anilistSearch": "Levi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
+    "kit": [
+      "Ackerman awakened combat instincts & spinning blade blitzes",
+      "ODM gear aerial mobility & Thunder Spears",
+      "Limited gas/blades; normal human durability"
+    ]
+  },
+  {
+    "id": "jjk_toji",
+    "name": "Toji Fushiguro",
+    "form": "Sorcerer Killer (Zero Cursed Energy)",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Toji Fushiguro",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg",
+    "kit": [
+      "Inverted Spear of Heaven (forces off any active ability on contact)",
+      "Split Soul Katana cuts soul directly; invisible to energy sensors",
+      "Peak Heavenly Restriction speed & senses"
+    ]
+  },
+  {
+    "id": "op_buggy",
+    "name": "Buggy the Clown",
+    "form": "Cross Guild Emperor (Failing Upward)",
+    "verse": "One Piece",
+    "tier": "C",
+    "anilistSearch": "Buggy",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png",
+    "kit": [
+      "Bara Bara no Mi (100% immune to all slashing/cutting attacks)",
+      "Muggy Ball miniature city-block explosive",
+      "God-tier intimidation bluffing & accidental luck"
+    ]
+  },
+  {
+    "id": "opm_king",
+    "name": "King",
+    "form": "World's Strongest Man (King Engine)",
+    "verse": "One Punch Man",
+    "tier": "C",
+    "anilistSearch": "King",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png",
+    "kit": [
+      "King Engine heartbeat terrorizes opponents into surrendering",
+      "100% passive luck summons Saitama or enemy self-sabotage",
+      "Literally an ordinary gamer with zero combat stats"
+    ]
+  },
+  {
+    "id": "dbs_whis",
+    "name": "Whis",
+    "form": "Universe 7 Angel Attendant",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Whis",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b76346-BNh2DE5Rh2IW.jpg",
+    "kit": [
+      "Perfected Ultra Instinct & Temporal Do-Over (3-minute rewind)",
+      "Effortlessly one-shots Gods of Destruction",
+      "Strictly bound by Angel Neutrality Law (erased if he fights seriously)"
+    ]
+  },
+  {
+    "id": "bleach_ichibe",
+    "name": "Ichibe Hyosube",
+    "form": "Shin'uchi (Shirafude Ichimonji)",
+    "verse": "Bleach TYBW",
+    "tier": "A",
+    "anilistSearch": "Ichibee Hyousube",
+    "image": "",
+    "kit": [
+      "Controls all 'Black' across the universe",
+      "Erases & renames targets' names to strip their powers to ant-level",
+      "Revives if someone speaks his name aloud"
+    ]
+  },
+  {
+    "id": "fate_kukulkan",
+    "name": "Kukulkan",
+    "form": "Archetype: ORT / Lostbelt King",
+    "verse": "Fate Series",
+    "tier": "A",
+    "anilistSearch": "Kukulkan Fate",
+    "image": "",
+    "kit": [
+      "Solar heart nuclear fusion output matching ORT",
+      "Last Sun concept-burning Noble Phantasm",
+      "Hyper-aggressive battle instincts"
+    ]
+  },
+  {
+    "id": "tensura_diablo",
+    "name": "Diablo",
+    "form": "Primordial Black (Turn Null Access)",
+    "verse": "Tensura",
+    "tier": "A",
+    "anilistSearch": "Diablo",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b131033-0LguIALHCBEH.jpg",
+    "kit": [
+      "Temptation World illusion-to-reality rewriting",
+      "Instant resurrection & analytical combat genius",
+      "Fanatical devotion to Rimuru above all else"
+    ]
+  },
+  {
+    "id": "jojo_pucci",
+    "name": "Enrico Pucci",
+    "form": "Made in Heaven",
+    "verse": "JoJo (All Parts)",
+    "tier": "A",
+    "anilistSearch": "Enrico Pucci",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17676-6m5VaQl0SR20.jpg",
+    "kit": [
+      "Accelerates universal time infinitely (infinite speed)",
+      "Resets the universe into a fated loop",
+      "Vulnerable to pure oxygen poisoning & heavy pre-acceleration hits"
+    ]
+  },
+  {
+    "id": "ttgl_lordgenome",
+    "name": "Lordgenome",
+    "form": "Spiral King (Lazengann)",
+    "verse": "TTGL",
+    "tier": "A",
+    "anilistSearch": "Lordgenome",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/5118.jpg",
+    "kit": [
+      "Overwhelming Spiral Power & Lazengann quantum-breakdown overload",
+      "Can absorb & convert Big Bang-level energy",
+      "Barehanded mech-ripping martial arts"
+    ]
+  },
+  {
+    "id": "naruto_kakashi",
+    "name": "Kakashi Hatake",
+    "form": "Double Mangekyou Sharingan (DMS)",
+    "verse": "Naruto Shippuden",
+    "tier": "B",
+    "anilistSearch": "Kakashi Hatake",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
+    "kit": [
+      "Kamui intangibility + long-range spatial sniping",
+      "Perfect Susanoo with Kamui Shuriken",
+      "Short duration before Six Paths chakra fades"
+    ]
+  },
+  {
+    "id": "bleach_ulquiorra",
+    "name": "Ulquiorra Cifer",
+    "form": "Segunda Etapa (Resurreccion)",
+    "verse": "Bleach TYBW",
+    "tier": "B",
+    "anilistSearch": "Ulquiorra Cifer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png",
+    "kit": [
+      "Lanza del Relampago nuke-spears & Cero Oscuras",
+      "High-speed regeneration (except brain/internal organs)",
+      "Cold, nihilistic detachment"
+    ]
+  },
+  {
+    "id": "op_blackbeard",
+    "name": "Marshall D. Teach (Blackbeard)",
+    "form": "Dual Devil Fruit (Yami + Gura)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Marshall D. Teach",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3331-7ZJDc4BNv9Yp.jpg",
+    "kit": [
+      "Darkness gravity absorbs & nullifies Devil Fruit/ability powers on touch",
+      "Quake-Quake island-shattering shockwaves",
+      "Takes 2x amplified physical pain & often gets careless"
+    ]
+  },
+  {
+    "id": "jjk_yuta",
+    "name": "Yuta Okkotsu",
+    "form": "Authentic Mutual Love + Rika",
+    "verse": "Jujutsu Kaisen",
+    "tier": "B",
+    "anilistSearch": "Yuuta Okkotsu",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg",
+    "kit": [
+      "5-minute full Rika manifestation + copied Cursed Techniques",
+      "Jacob's Ladder (extinguishes cursed/supernatural techniques)",
+      "Massive Cursed Energy reserves & Reverse Cursed Technique"
+    ]
+  },
+  {
+    "id": "csm_quanxi",
+    "name": "Quanxi",
+    "form": "Crossbow Hybrid (First Devil Hunter)",
+    "verse": "Chainsaw Man",
+    "tier": "B",
+    "anilistSearch": "Quanxi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162123-GmQLb9p2iWxQ.jpg",
+    "kit": [
+      "FTE (faster-than-eye) blitz decapitation speed",
+      "Hybrid immortality via blood consumption & arrow volley form",
+      "Unmatched hand-to-hand martial arts"
+    ]
+  },
+  {
+    "id": "bc_yami",
+    "name": "Yami Sukehiro",
+    "form": "Dark Cloaked Dimension Slash",
+    "verse": "Black Clover",
+    "tier": "B",
+    "anilistSearch": "Yami Sukehiro",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b124440-Lpdo6y8cljV6.png",
+    "kit": [
+      "Dimension Slash & Death Thrust cut through space and barriers",
+      "Ki sensing + Mana Zone black hole absorption",
+      "Frequently needs bathroom breaks mid-crisis"
+    ]
+  },
+  {
+    "id": "hxh_gon",
+    "name": "Gon Freecss",
+    "form": "Adult Gon (Sacrificial Vow)",
+    "verse": "Hunter x Hunter (2011)",
+    "tier": "C",
+    "anilistSearch": "Gon Freecss",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
+    "kit": [
+      "Catastrophic Jajanken rock-paper-scissors aura strikes",
+      "Speed & power rivaling Pre-Rose Meruem",
+      "Reckless self-sacrifice mentality; burns out completely afterward"
+    ]
+  },
+  {
+    "id": "jjk_hakari",
+    "name": "Kinji Hakari",
+    "form": "Idle Death Gamble (Jackpot Mode)",
+    "verse": "Jujutsu Kaisen",
+    "tier": "C",
+    "anilistSearch": "Kinji Hakari",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b197584-fK7Jc6DLfx7e.jpg",
+    "kit": [
+      "4 minutes 11 seconds of infinite energy & automatic immortality after hitting Jackpot",
+      "Rough serrated Cursed Energy punches",
+      "Vulnerable between Domain rolls if RNG fails"
+    ]
+  },
+  {
+    "id": "ds_akaza",
+    "name": "Akaza",
+    "form": "Upper Rank Three (Compass Needle)",
+    "verse": "Demon Slayer",
+    "tier": "C",
+    "anilistSearch": "Akaza",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png",
+    "kit": [
+      "Technique Development: Compass Needle auto-detects opponent's fighting spirit",
+      "Instant limb regeneration & shockwave martial arts",
+      "Refuses to harm women; dies to sunlight"
+    ]
+  },
+  {
+    "id": "fma_edward",
+    "name": "Edward Elric",
+    "form": "Fullmetal Alchemist (Clap Transmutation)",
+    "verse": "Fullmetal Alchemist",
+    "tier": "C",
+    "anilistSearch": "Edward Elric",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
+    "kit": [
+      "Instant hand-clap matter/terrain restructuring",
+      "Automail blade & elite agile martial arts",
+      "Flying into an uncontrollable rage if called 'short'"
+    ]
+  },
+  {
+    "id": "gintama_takasugi",
+    "name": "Shinsuke Takasugi",
+    "form": "Kiheitai Commander",
+    "verse": "Gintama",
+    "tier": "C",
+    "anilistSearch": "Shinsuke Takasugi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2948-Er1xnL05k1oU.png",
+    "kit": [
+      "Lethal Joui War swordsmanship equal to Gintoki",
+      "Ruthless guerrilla tactics & explosives",
+      "Pure human durability with one blind eye"
+    ]
+  },
+  {
+    "id": "opm_mumen",
+    "name": "Mumen Rider",
+    "form": "C-Class Rank 1 (Justice Crash)",
+    "verse": "One Punch Man",
+    "tier": "C",
+    "anilistSearch": "Satoru",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+    "kit": [
+      "Justice Crash bicycle throw & Justice Tackle",
+      "100% unbreakable heroic spirit that refuses to stay down",
+      "Literally a normal guy on a bicycle"
+    ]
+  }
+]

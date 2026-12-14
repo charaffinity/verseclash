@@ -1,0 +1,255 @@
+[
+  {
+    "id": "scen_equal_stats",
+    "name": "Equalized Speed & Stats",
+    "tag": "EQUALIZER",
+    "effect": "Both fighters are scaled to the exact same physical strength, speed, and durability. Victory depends 100% on Battle IQ, martial arts skill, and Power System synergy."
+  },
+  {
+    "id": "scen_bloodlusted",
+    "name": "Bloodlusted — Instant Kill Intent",
+    "tag": "STAKES",
+    "effect": "In-character arrogance, monologuing, and holding back are turned OFF. Both fighters immediately go for their strongest lethal move from second zero."
+  },
+  {
+    "id": "scen_in_character",
+    "name": "Strict In-Character Morality",
+    "tag": "RULE",
+    "effect": "Heroes refuse to kill, villains monologue and underestimate foes, and lazy characters would rather go home. Win by knockout, sealing, or forcing surrender."
+  },
+  {
+    "id": "scen_namek_5min",
+    "name": "5 Minutes Until Planet Explodes",
+    "tag": "HAZARD",
+    "effect": "The arena is destabilizing in lava and lightning and will detonate in 5 minutes. Fighters who cannot survive in outer space lose if they stall."
+  },
+  {
+    "id": "scen_underwater",
+    "name": "Submerged Deep-Sea Trench",
+    "tag": "ENVIRONMENT",
+    "effect": "The entire battle takes place 1,000 meters underwater. Devil Fruit users are paralyzed, fire/lightning attacks behave differently, and non-amphibious fighters must hold their breath."
+  },
+  {
+    "id": "scen_shibuya_crowded",
+    "name": "Crowded Shibuya Station",
+    "tag": "ENVIRONMENT",
+    "effect": "Surrounded by thousands of innocent civilians in tight underground corridors. Heroes must protect bystanders while villains can use them as shields or fuel."
+  },
+  {
+    "id": "scen_prep_time",
+    "name": "24 Hours of Prep Time & Wiki Access",
+    "tag": "TACTICAL",
+    "effect": "Both fighters get 24 hours in isolation with full knowledge of the opponent's Character Card and Power System before stepping into the arena."
+  },
+  {
+    "id": "scen_no_hax",
+    "name": "Pure Hands — Conceptual Hax Sealed",
+    "tag": "EQUALIZER",
+    "effect": "Reality warping, timeline erasure, causality loops, and instant-death rules are disabled. Fighters must win using physical combat, energy blasts, and tactical outplays."
+  },
+  {
+    "id": "scen_verse_equalization",
+    "name": "Full Verse Equalization",
+    "tag": "RULE",
+    "effect": "Chakra, Ki, Reiatsu, Cursed Energy, Nen, and Magic are treated as the exact same energy—meaning energy-negation, sensing, and soul-crush mechanics interact directly."
+  },
+  {
+    "id": "scen_tournament_ringout",
+    "name": "Tournament of Power Ring-Out",
+    "tag": "RULE",
+    "effect": "No killing allowed, and flight is disabled. First fighter knocked off the floating stone arena into the void loses immediately."
+  },
+  {
+    "id": "scen_total_darkness",
+    "name": "Pitch-Black Shadow Realm",
+    "tag": "ENVIRONMENT",
+    "effect": "Zero light, zero sound, and sensory deprivation. Fighters without extrasensory perception, danger sense, or echolocation are fighting completely blind."
+  },
+  {
+    "id": "scen_zero_gravity",
+    "name": "Zero-Gravity Asteroid Field",
+    "tag": "ENVIRONMENT",
+    "effect": "No ground to push off of and floating debris everywhere. Fighters without flight or propulsion struggle to aim or recover momentum."
+  },
+  {
+    "id": "scen_glass_cannon",
+    "name": "Sudden Death — 1 HP Mode",
+    "tag": "STAKES",
+    "effect": "Regeneration, immortality, and extra lives are turned OFF. The very first clean hit—even a scratch—immediately ends the match."
+  },
+  {
+    "id": "scen_friendly_sparring",
+    "name": "Friendly Sparring Match",
+    "tag": "RULE",
+    "effect": "Both fighters treat each other as training partners rather than mortal enemies. Characters who scale off rage, hatred, or desperation cannot access those triggers."
+  },
+  {
+    "id": "scen_mirror_dimension",
+    "name": "Indestructible Hyperbolic Time Chamber",
+    "tag": "ENVIRONMENT",
+    "effect": "Infinite white void with 10x gravity and zero environmental objects to throw, hide behind, or draw ambient energy from."
+  },
+  {
+    "id": "scen_tag_assist",
+    "name": "Surprise Sidekick Interference",
+    "tag": "CHAOS",
+    "effect": "Halfway through the fight, each character's canon best friend or rival bursts into the arena to either help them or accidentally ruin their plan."
+  },
+  {
+    "id": "scen_reverse_stats",
+    "name": "Underdog Inversion",
+    "tag": "EQUALIZER",
+    "effect": "If one character is from a lower Tier than their opponent, the lower-Tier fighter gets a massive flat stat boost to match their opponent's physical tier."
+  },
+  {
+    "id": "scen_courtroom",
+    "name": "Phoenix Wright Ace Attorney Trial",
+    "tag": "CHAOS",
+    "effect": "Physical violence is banned—both fighters must stand at podiums and convince a judge why their opponent is guilty of crimes."
+  },
+    {
+    "id": "scen_domain_clash",
+    "name": "Collapsing Reality Barrier",
+    "tag": "HAZARD",
+    "effect": "The arena shrinks inward by 10 meters every 15 seconds. Long-range snipers and passive stallers are rapidly forced into point-blank melee range."
+  },
+  {
+    "id": "scen_power_swap",
+    "name": "Body-Swap Freaky Friday",
+    "tag": "CHAOS",
+    "effect": "Both fighters wake up inside their opponent's body (keeping their own mind and Battle IQ, but piloting their opponent's Character + Power System)."
+  },
+  {
+    "id": "scen_no_items",
+    "name": "Final Destination — Weapons & Gear Confiscated",
+    "tag": "RULE",
+    "effect": "All external swords, guns, notebooks, mech suits, and artifacts vanish. Fighters must rely strictly on barehanded combat and innate abilities."
+  },
+  {
+    "id": "scen_infinite_energy",
+    "name": "Infinite Mana / Zero Cooldowns",
+    "tag": "STAKES",
+    "effect": "Stamina drain, chakra limits, and energy exhaustion are removed—but physical recoil and self-damage drawbacks still apply."
+  },
+  {
+    "id": "scen_mirror_match_rules",
+    "name": "Silence — No Speaking or Chanting",
+    "tag": "RULE",
+    "effect": "The arena is completely soundproofed. Incantations, vocal commands, Red Truths, and speech-based mind games cannot be heard."
+  },
+  {
+    "id": "scen_rainstorm",
+    "name": "Torrential Supercell Thunderstorm",
+    "tag": "ENVIRONMENT",
+    "effect": "Blinding rain, hurricane winds, and constant natural lightning strikes pelt the battlefield every second."
+  },
+  {
+    "id": "scen_sunlight_noon",
+    "name": "High Noon in the Sahara Desert",
+    "tag": "ENVIRONMENT",
+    "effect": "Scorching cloudless sunlight at peak noon with zero shade or water. Vampires, demons, and shadow-based fighters suffer severe passive burns."
+  },
+  {
+    "id": "scen_glass_bridge",
+    "name": "Fragile Sky-Bridge Over an Abyss",
+    "tag": "ENVIRONMENT",
+    "effect": "Fighting on a narrow glass bridge suspended 10 miles high. Massive area-of-effect attacks shatter the floor beneath the user's own feet."
+  },
+  {
+    "id": "scen_tag_nerf",
+    "name": "Glass Cannon Overdrive (10x Damage)",
+    "tag": "STAKES",
+    "effect": "Every attack deals 10x normal damage, while defensive barriers and durability are cut in half."
+  },
+  {
+    "id": "scen_mind_link",
+    "name": "Telepathic Open-Book Link",
+    "tag": "TACTICAL",
+    "effect": "Both fighters can read each other's surface thoughts in real time—making surprise ambushes, feints, and hidden traps impossible."
+  },
+  {
+    "id": "scen_anti_regen",
+    "name": "Permanent Wounds — Healing Disabled",
+    "tag": "STAKES",
+    "effect": "All healing factors, immortality, and time-rewinding damage recovery are turned OFF. Every cut and bruise stays permanent."
+  },
+  {
+    "id": "scen_giant_kaiju",
+    "name": "Attack on Tokyo — Giant Kaiju Rampage",
+    "tag": "CHAOS",
+    "effect": "A city-sized, invincible Godzilla-like monster is stomping through the arena attacking whoever makes the loudest noise or biggest explosion."
+  },
+  {
+    "id": "scen_personality_flip",
+    "name": "Moral Alignment Inversion",
+    "tag": "CHAOS",
+    "effect": "Noble heroes become ruthless, dirty-fighting villains, while ruthless villains become overly honorable and refuse cheap shots."
+  },
+  {
+    "id": "scen_sudden_overtime",
+    "name": "30-Second Blitz — Sudden Overtime",
+    "tag": "STAKES",
+    "effect": "Transformations and charge-up moves are skipped—both fighters start at 100% peak output, and whoever holds center stage after 30 seconds wins."
+  },
+    {
+    "id": "scen_namek_lava",
+    "name": "Erupting Volcanic Caldera",
+    "tag": "ENVIRONMENT",
+    "effect": "Rising magma, toxic sulfur ash, and crumbling obsidian pillars. Fighters without flight or heat resistance take constant burn damage."
+  },
+  {
+    "id": "scen_hueco_mundo",
+    "name": "Hueco Mundo Endless Desert Night",
+    "tag": "ENVIRONMENT",
+    "effect": "Perpetual moonlight over infinite white quartz dunes—amply boosts spiritual/darkness abilities while removing all cover."
+  },
+  {
+    "id": "scen_sky_island",
+    "name": "Skypiea Cloud Sea (10,000m High)",
+    "tag": "ENVIRONMENT",
+    "effect": "Thin high-altitude air reduces stamina by 40%, and falling through the soft cloud floor drops fighters 10 kilometers to the ocean."
+  },
+  {
+    "id": "scen_cyberpunk_city",
+    "name": "Neon Rain-Soaked Megacity",
+    "tag": "ENVIRONMENT",
+    "effect": "Packed skyscrapers, live power lines, billboards, and slick rooftops—ideal for stealth, ambushes, and electrical conduction."
+  },
+  {
+    "id": "scen_ice_glacier",
+    "name": "Sub-Zero Arctic Blizzard",
+    "tag": "ENVIRONMENT",
+    "effect": "-60°C whiteout blizzard with slippery ice sheets and zero visibility beyond 10 feet."
+  },
+  {
+    "id": "scen_mirror_maze",
+    "name": "Infinite Hall of Mirrors",
+    "tag": "ENVIRONMENT",
+    "effect": "Thousands of indestructible reflective mirrors refract lasers/beams wildly and create endless false reflections."
+  },
+  {
+    "id": "scen_dojo_tatami",
+    "name": "Tiny 10x10ft Wooden Dojo",
+    "tag": "ENVIRONMENT",
+    "effect": "Cramped indoor martial arts room—stepping outside the tatami mat disqualifies you, preventing long-range kiting."
+  },
+  {
+    "id": "scen_anti_magic_zone",
+    "name": "Mana-Draining Miasma Swamp",
+    "tag": "HAZARD",
+    "effect": "Thick purple fog steadily drains energy reserves every 10 seconds and slows movement in waist-deep mud."
+  },
+  {
+    "id": "scen_library_silence",
+    "name": "Whisper-Quiet Ancient Library",
+    "tag": "RULE",
+    "effect": "Any fighter who makes a loud noise or causes collateral damage is immediately dogpiled by invulnerable spectral librarians."
+  },
+  {
+    "id": "scen_space_station",
+    "name": "Pressurized Orbital Space Station",
+    "tag": "ENVIRONMENT",
+    "effect": "One stray energy blast punctures the hull, sucking all oxygen out into the vacuum of space."
+  }
+
+]
