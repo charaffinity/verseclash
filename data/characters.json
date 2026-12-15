@@ -1601,8 +1601,8 @@
     "form": "Shin'uchi (Shirafude Ichimonji)",
     "verse": "Bleach TYBW",
     "tier": "A",
-    "anilistSearch": "Ichibee Hyousube",
-    "image": "",
+    "anilistSearch": "Ichibe Hyousube",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b74359-ruMPBJV92Ncr.jpg",
     "kit": [
       "Controls all 'Black' across the universe",
       "Erases & renames targets' names to strip their powers to ant-level",
@@ -1615,8 +1615,8 @@
     "form": "Archetype: ORT / Lostbelt King",
     "verse": "Fate Series",
     "tier": "A",
-    "anilistSearch": "Kukulkan Fate",
-    "image": "",
+    "anilistSearch": "Kukulkan",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b153326-QjTREoarDp6g.png",
     "kit": [
       "Solar heart nuclear fusion output matching ORT",
       "Last Sun concept-burning Noble Phantasm",
@@ -1831,6 +1831,160 @@
       "Justice Crash bicycle throw & Justice Tackle",
       "100% unbreakable heroic spirit that refuses to stay down",
       "Literally a normal guy on a bicycle"
+    ]
+  },
+  {
+    "id": "bleach_gremmy",
+    "name": "Gremmy Thoumeaux",
+    "form": "Sternritter V — The Visionary",
+    "verse": "Bleach TYBW",
+    "tier": "A",
+    "anilistSearch": "Gremmy Thoumeaux",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b189752-PozaqknSCGPS.png",
+    "kit": [
+      "Turns anything he imagines into instant physical reality (lava, vacuum of space, meteors)",
+      "Can clone himself to multiply imagination output",
+      "If he imagines losing or his own body breaking, it happens to him"
+    ]
+  },
+  {
+    "id": "fate_tiamat",
+    "name": "Tiamat (Beast II)",
+    "form": "Primordial Mother / Sea of Life",
+    "verse": "Fate Series",
+    "tier": "A",
+    "anilistSearch": "Tiamat",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b159862-9keiYTwHPJSh.png",
+    "kit": [
+      "Paradox Restoration: cannot die while anything living exists",
+      "Black Mud corrupts & mutates anything it touches into Lahmu",
+      "Subconsciously holds herself back out of maternal love"
+    ]
+  },
+  {
+    "id": "magi_sinbad",
+    "name": "Sinbad",
+    "form": "Sacred Palace Guardian (7 Djinn Equip)",
+    "verse": "Magi",
+    "tier": "A",
+    "anilistSearch": "Sinbad",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b42528-WS92Fmtwx7x0.png",
+    "kit": [
+      "Rewrites destiny & swaps hierarchy of gods from the Sacred Palace",
+      "7 Djinn Equips (lightning, gravity, sound, mind control, ice)",
+      "Unmatched charisma & master manipulator"
+    ]
+  },
+  {
+    "id": "misfit_anos",
+    "name": "Anos Voldigoad",
+    "form": "Demon King of Tyranny (Venuzdonoa)",
+    "verse": "Misfit of Demon King Academy",
+    "tier": "A",
+    "anilistSearch": "Anos Voldigoad",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138595-Z6j0gP9s7avX.png",
+    "kit": [
+      "Venuzdonoa sword destroys reason, logic, and immortality itself",
+      "Resurrects from source erasure through sheer willpower",
+      "Casually flicks away universe-busting attacks"
+    ]
+  },
+  {
+    "id": "jjk_mahoraga",
+    "name": "Eight-Handled Sword Mahoraga",
+    "form": "Divine General (Dharmachakra Wheel)",
+    "verse": "Jujutsu Kaisen",
+    "tier": "B",
+    "anilistSearch": "Mahoraga",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b319339-B50Yn0NHXCua.png",
+    "kit": [
+      "Adapts to any phenomenon, attack, or hax after one wheel spin",
+      "Positive-energy Sword of Extermination vaporizes curses/spirits",
+      "Must be one-shotted before adaptation completes"
+    ]
+  },
+  {
+    "id": "mha_shigaraki",
+    "name": "Tomura Shigaraki",
+    "form": "Apex All For One Body",
+    "verse": "My Hero Academia",
+    "tier": "B",
+    "anilistSearch": "Tomura Shigaraki",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg",
+    "kit": [
+      "City-wiping Decay spreads through any connected ground or object",
+      "Prime All Might physical stats + hyper-regeneration + Danger Sense",
+      "Vulnerable to erasure quirks or airborne isolation"
+    ]
+  },
+  {
+    "id": "frieren_frieren",
+    "name": "Frieren",
+    "form": "Frieren the Slayer (1,000+ Years Mana)",
+    "verse": "Frieren: Beyond Journey's End",
+    "tier": "B",
+    "anilistSearch": "Frieren",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
+    "kit": [
+      "Pinnacle Zoltraak soul-tracking offense & hexagonal defensive barriers",
+      "Conceals her colossal mana pool until point-blank range",
+      "Weak to mimics and physical blitzes while casting"
+    ]
+  },
+  {
+    "id": "csm_aki",
+    "name": "Aki Hayakawa",
+    "form": "Future Devil + Curse Nail Sword",
+    "verse": "Chainsaw Man",
+    "tier": "C",
+    "anilistSearch": "Aki Hayakawa",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
+    "kit": [
+      "Sees several seconds into the future to dodge & counter",
+      "3-strike Curse Sword summons instant lethal devil bite",
+      "Normal human durability; each contract drains lifespan"
+    ]
+  },
+  {
+    "id": "ds_tengen",
+    "name": "Tengen Uzui",
+    "form": "Sound Hashira (Musical Score)",
+    "verse": "Demon Slayer",
+    "tier": "C",
+    "anilistSearch": "Tengen Uzui",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png",
+    "kit": [
+      "Converts opponent's attack rhythm into a readable Musical Score",
+      "Twin cleavers + anti-demon gunpowder bombs + shinobi stealth",
+      "Poison resistance & flamboyant speed"
+    ]
+  },
+  {
+    "id": "jojo_joseph",
+    "name": "Joseph Joestar",
+    "form": "Battle Tendency Prime (Tommy Gun + Clackers)",
+    "verse": "JoJo (All Parts)",
+    "tier": "C",
+    "anilistSearch": "Joseph Joestar",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+    "kit": [
+      "Predicts opponent's next line ('Your next line is...') + absurd improvising",
+      "Hamon ripple traps & secret Joestar technique (tactical retreat)",
+      "Low raw power—wins purely through 4D bluffing"
+    ]
+  },
+  {
+    "id": "baki_hanayama",
+    "name": "Kaoru Hanayama",
+    "form": "Standing Man (Vice Grip)",
+    "verse": "Baki",
+    "tier": "C",
+    "anilistSearch": "Kaoru Hanayama",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10501-YXNA2kF1bi5X.png",
+    "kit": [
+      "Grip strength explodes limbs like overripe fruit; punches shatter armored cars",
+      "Refuses to dodge or block out of yakuza pride",
+      "Survives sniper rounds and continues standing"
     ]
   }
 ]

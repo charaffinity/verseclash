@@ -191,7 +191,7 @@
     "tag": "STAKES",
     "effect": "Transformations and charge-up moves are skipped—both fighters start at 100% peak output, and whoever holds center stage after 30 seconds wins."
   },
-  {
+    {
     "id": "scen_namek_lava",
     "name": "Erupting Volcanic Caldera",
     "tag": "ENVIRONMENT",
@@ -250,6 +250,90 @@
     "name": "Pressurized Orbital Space Station",
     "tag": "ENVIRONMENT",
     "effect": "One stray energy blast punctures the hull, sucking all oxygen out into the vacuum of space."
+  },
+  {
+    "id": "scen_chunindesert",
+    "name": "Forest of Death (Chunin Survival Exam)",
+    "tag": "ENVIRONMENT",
+    "effect": "Dense giant-tree canopy crawling with venomous predators. Stealth, traps, and tracking matter just as much as raw firepower."
+  },
+  {
+    "id": "scen_kaguya_love",
+    "name": "Shuchiin Student Council Mind-Game",
+    "tag": "RULE",
+    "effect": "Physical violence is banned—whoever tricks the other fighter into confessing fear or admitting inferiority first wins."
+  },
+  {
+    "id": "scen_gravity_room",
+    "name": "Capsule Corp 300x Gravity Chamber",
+    "tag": "HAZARD",
+    "effect": "Crushing 300G gravity pins non-superhuman bodies to the floor and multiplies the weight of every weapon and projectile by 300."
+  },
+  {
+    "id": "scen_davy_back",
+    "name": "Davy Back Groggy Ring",
+    "tag": "RULE",
+    "effect": "Lethal attacks are disqualified—fighters must score by launching their opponent into a suspended ring goal using only improvised props."
+  },
+  {
+    "id": "scen_shibuya_station",
+    "name": "Crowded Shibuya B5F Subway Platform",
+    "tag": "ENVIRONMENT",
+    "effect": "Hundreds of innocent bystanders are trapped on the platform; harming a single civilian costs that fighter 50% of their power."
+  },
+  {
+    "id": "scen_time_loop",
+    "name": "10-Second Bites the Dust Time Loop",
+    "tag": "RULE",
+    "effect": "Every 10 seconds, time rewinds to the start of the clash—both fighters keep full memory of the previous loop's attacks."
+  },
+  {
+    "id": "scen_soul_society_gate",
+    "name": "Sekkiseki Spirit-Blocking Fortress",
+    "tag": "HAZARD",
+    "effect": "Walls absorb all ranged energy beams and portals, forcing fighters into tight corridor close-quarters combat."
+  },
+  {
+    "id": "scen_casino_gamble",
+    "name": "Kakegurui High-Stakes Coin Flip",
+    "tag": "RULE",
+    "effect": "Every 15 seconds, a rigged coin flips: Heads doubles one fighter's speed, Tails swaps both fighters' Power Systems!"
+  },
+  {
+    "id": "scen_impel_down_l4",
+    "name": "Impel Down Level 4: Blazing Hell",
+    "tag": "ENVIRONMENT",
+    "effect": "Suspended narrow bridge over a boiling blood lake—ring-out means instant incineration."
+  },
+  {
+    "id": "scen_zero_gravity",
+    "name": "Zero-Gravity Orbital Debris Field",
+    "tag": "ENVIRONMENT",
+    "effect": "No ground to push off from; every punch or blast launches the user backward across drifting satellite wreckage."
+  },
+  {
+    "id": "scen_mirror_world",
+    "name": "Brulee's Mirror World Labyrinth",
+    "tag": "ENVIRONMENT",
+    "effect": "Fighters can step through mirrors to flank from any angle, but shattering too many mirrors traps both inside."
+  },
+  {
+    "id": "scen_reverse_stats",
+    "name": "Opposite Day (Weakness = Strength)",
+    "tag": "RULE",
+    "effect": "Overwhelming cosmic attacks bounce off harmlessly, while street-level martial arts, bluffs, and low-tier tricks deal maximum damage."
+  },
+  {
+    "id": "scen_cooking_duel",
+    "name": "Food Wars Shokugeki Stadium",
+    "tag": "RULE",
+    "effect": "Fighters must use their powers and weapons to cook a 5-star dish in 60 seconds—destroying the opponent's kitchen is legal."
+  },
+  {
+    "id": "scen_titan_forest",
+    "name": "Giant Titan Forest (80-Meter Trees)",
+    "tag": "ENVIRONMENT",
+    "effect": "Towering redwood trees block line-of-sight and give massive vertical mobility to agile fighters."
   }
 
 ]
