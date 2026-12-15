@@ -119,4 +119,125 @@
     "severity": "Tactical",
     "penalty": "Every 15 seconds, forgets why they are fighting and who their opponent is, resetting their battle strategy."
   }
+    {
+    "id": "nerf_no_left_turns",
+    "name": "Zoolander Syndrome (No Left Turns)",
+    "severity": "Tactical",
+    "penalty": "Physically incapable of turning or dodging to the left—must rotate 270 degrees clockwise to face left."
+  },
+  {
+    "id": "nerf_voice_activated",
+    "name": "Anime Attack Name Callouts",
+    "severity": "Tactical",
+    "penalty": "Every punch, block, dodge, or ability fails unless the user shouts its full dramatic name out loud first."
+  },
+  {
+    "id": "nerf_hiccups",
+    "name": "Violent Uncontrollable Hiccups",
+    "severity": "Minor",
+    "penalty": "Hiccups violently every 3 seconds, interrupting fine aim, stealth, and steady breathing techniques."
+  },
+  {
+    "id": "nerf_wet_socks",
+    "name": "Soaking Wet Socks & Slippery Shoes",
+    "severity": "Minor",
+    "penalty": "Zero floor traction—any sudden dash, pivot, or heavy punch causes the user to slip and slide across the ground."
+  },
+  {
+    "id": "nerf_no_block",
+    "name": "All Offense, Zero Guard",
+    "severity": "Major",
+    "penalty": "Cannot block, parry, or raise defensive barriers—can only dodge or tank hits head-on."
+  },
+  {
+    "id": "nerf_tunnel_target",
+    "name": "Forced Pacifist Until Hit",
+    "severity": "Tactical",
+    "penalty": "Cannot initiate an attack or activate offensive abilities until the opponent strikes them first."
+  },
+  {
+    "id": "nerf_glass_weapon",
+    "name": "One-Use Fragile Weapons",
+    "severity": "Moderate",
+    "penalty": "Any sword, construct, or projectile they create shatters permanently after a single clash."
+  },
+  {
+    "id": "nerf_shared_pain",
+    "name": "Empathic Pain Mirror",
+    "severity": "Major",
+    "penalty": "Feels 100% of the physical pain of every hit they land on their opponent (without taking the actual wound)."
+  },
+  {
+    "id": "nerf_no_regen",
+    "name": "Healing Factor Disabled",
+    "severity": "Major",
+    "penalty": "All cellular regeneration, immortality resets, and self-healing powers are completely turned off."
+  },
+  {
+    "id": "nerf_slow_mo_walk",
+    "name": "Mandatory Power-Walk Only",
+    "severity": "Major",
+    "penalty": "Cannot run, sprint, or dash—may only walk forward at a slow, dramatic villain pace (short-range teleports still work)."
+  },
+  {
+    "id": "nerf_sunburn",
+    "name": "Severe Photosensitivity",
+    "severity": "Moderate",
+    "penalty": "Any bright flash, explosion, lightning bolt, or sunlight temporarily blinds and blisters the user for 4 seconds."
+  },
+  {
+    "id": "nerf_butterfingers",
+    "name": "Chronic Butterfingers",
+    "severity": "Tactical",
+    "penalty": "Drops whatever weapon, item, or orb they are holding every 10 seconds and must bend down to pick it back up."
+  },
+  {
+    "id": "nerf_no_dominants",
+    "name": "Non-Dominant Limb Only",
+    "severity": "Moderate",
+    "penalty": "Can only strike, block, or fire attacks using their weaker off-hand or off-foot."
+  },
+  {
+    "id": "nerf_countdown_bomb",
+    "name": "60-Second Sudden Death Collar",
+    "severity": "Major",
+    "penalty": "Wears an unremovable collar that detonates instantly if the user fails to end the fight within 60 seconds."
+  },
+  {
+    "id": "nerf_zero_stealth",
+    "name": "Constant Boss Music & Spotlights",
+    "severity": "Minor",
+    "penalty": "Followed everywhere by booming orchestral choir music and a bright overhead spotlight, making ambushes impossible."
+  },
+  {
+    "id": "nerf_honest_answers",
+    "name": "Compulsive Truth-Telling",
+    "severity": "Tactical",
+    "penalty": "Cannot bluff, feint, or lie—must truthfully answer any question the opponent asks mid-fight."
+  },
+  {
+    "id": "nerf_tiny_size",
+    "name": "Shrunk to 6 Inches Tall",
+    "severity": "Major",
+    "penalty": "Reduced to the size of an action figure while keeping 100% of their original power output and speed."
+  },
+  {
+    "id": "nerf_friendly_target",
+    "name": "Magnetized to Metal Debris",
+    "severity": "Moderate",
+    "penalty": "Acts like a powerful electromagnet—all nearby metal objects, blades, and vehicles constantly fly straight at them."
+  },
+  {
+    "id": "nerf_no_repeat_moves",
+    "name": "Single-Use Move Pool",
+    "severity": "Tactical",
+    "penalty": "Cannot use the same punch, technique, or spell twice—every action must be a completely different move."
+  },
+  {
+    "id": "nerf_heavy_lag_recovery",
+    "name": "5-Second End-Lag After Big Moves",
+    "severity": "Moderate",
+    "penalty": "Completely frozen and unable to move or guard for 5 full seconds after using any signature or high-output attack."
+  }
+
 ]
