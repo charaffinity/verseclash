@@ -30,16 +30,6 @@ try {
 } catch {
   comboLeaderboard = [];
 }
-app.get('/api/stats', (req, res) => {
-  const uniqueVerses = new Set(characters.map((c) => c.verse)).size;
-  res.json({
-    verses: uniqueVerses,
-    characters: characters.length,
-    systems: systems.length,
-    nerfs: nerfs.length,
-    scenarios: scenarios.length,
-  });
-});
 
 function saveCombos() {
   fs.writeFileSync(COMBOS_PATH, JSON.stringify(comboLeaderboard, null, 2), 'utf-8');
@@ -53,6 +43,14 @@ function getTopCombos() {
 
 const characters = JSON.parse(fs.readFileSync(path.resolve('./data/characters.json'), 'utf-8'));
 const systems = JSON.parse(fs.readFileSync(path.resolve('./data/systems.json'), 'utf-8'));
+app.get('/api/stats', (req, res) => {
+  const uniqueVerses = new Set(characters.map((c) => c.verse)).size;
+  res.json({
+    verses: uniqueVerses,
+    characters: characters.length,
+    systems: systems.length,
+  });
+});
 
 const rooms = new Map();
 
@@ -87,6 +85,7 @@ function createRoom(hostId, hostName, tierFilter = 'ALL', drawMode = 'RANDOM') {
     drawMode,
     aiEnabled: true,
     players: [{ id: hostId, name: hostName, score: 0 }],
+    spectators: [],
     charDeck: shuffle(filteredChars),
     sysDeck: shuffle(systems),
     scenDeck: shuffle(scenarios),
@@ -112,7 +111,7 @@ function drawCard(room, type) {
     if (room.charDeck.length === 0) {
       const pool = room.tierFilter === 'ALL'
         ? characters
-        : characters.filter((c) => c.tier === tierFilter);
+        : characters.filter((c) => c.tier === room.tierFilter);
       room.charDeck = shuffle(pool);
     }
     return room.charDeck.pop();
@@ -142,6 +141,7 @@ function sanitizeRoom(room) {
     drawMode: room.drawMode,
     aiEnabled: room.aiEnabled,
     players: room.players,
+    spectators: room.spectators,
     phase: room.phase,
     round: room.round,
     matchup: room.matchup,
@@ -210,21 +210,52 @@ io.on('connection', (socket) => {
     socket.emit('room_joined', { playerId: socket.id, room: sanitizeRoom(room) });
   });
 
-  socket.on('join_room', ({ code, name }) => {
+    socket.on('join_room', ({ code, name, asSpectator }) => {
     const roomCode = (code || '').trim().toUpperCase();
     const room = rooms.get(roomCode);
     if (!room) {
       return socket.emit('error_msg', 'Room not found! Check the 4-letter code.');
     }
-    const cleanName = (name || 'Fighter').trim().slice(0, 16);
-    room.players.push({ id: socket.id, name: cleanName, score: 0 });
+    const cleanName = (name || (asSpectator ? 'Spectator' : 'Fighter')).trim().slice(0, 16);
     socket.join(room.code);
     socket.data.roomCode = room.code;
 
-    socket.emit('room_joined', { playerId: socket.id, room: sanitizeRoom(room) });
-    io.to(room.code).emit('room_update', sanitizeRoom(room));
-    io.to(room.code).emit('chat_message', { system: true, text: `${cleanName} entered the arena.` });
+    if (asSpectator) {
+      room.spectators.push({ id: socket.id, name: cleanName });
+      socket.emit('room_joined', { playerId: socket.id, room: sanitizeRoom(room) });
+      io.to(room.code).emit('room_update', sanitizeRoom(room));
+      io.to(room.code).emit('chat_message', { system: true, text: `👁️ ${cleanName} joined as a spectator!` });
+
+    } else {
+      room.players.push({ id: socket.id, name: cleanName, score: 0 });
+      socket.emit('room_joined', { playerId: socket.id, room: sanitizeRoom(room) });
+      io.to(room.code).emit('room_update', sanitizeRoom(room));
+      io.to(room.code).emit('chat_message', { system: true, text: `🔥 ${cleanName} entered the arena!` });
+    }
   });
+  socket.on('toggle_spectator', () => {
+    const room = rooms.get(socket.data.roomCode);
+    if (!room) return;
+    if (room.phase !== 'LOBBY' && (room.matchup.p1?.id === socket.id || room.matchup.p2?.id === socket.id)) {
+      return socket.emit('error_msg', 'Finish your current clash before switching to Spectator!');
+    }
+
+    const pIdx = room.players.findIndex((p) => p.id === socket.id);
+    if (pIdx !== -1) {
+      const [player] = room.players.splice(pIdx, 1);
+      room.spectators.push({ id: player.id, name: player.name });
+      io.to(room.code).emit('chat_message', { system: true, text: `👁️ ${player.name} moved to Spectators.` });
+    } else {
+      const sIdx = room.spectators.findIndex((s) => s.id === socket.id);
+      if (sIdx !== -1) {
+        const [spec] = room.spectators.splice(sIdx, 1);
+        room.players.push({ id: spec.id, name: spec.name, score: 0 });
+        io.to(room.code).emit('chat_message', { system: true, text: `⚔️ ${spec.name} joined the Fighter Pool!` });
+      }
+    }
+    io.to(room.code).emit('room_update', sanitizeRoom(room));
+  });
+
 
   socket.on('start_game', () => {
     const room = rooms.get(socket.data.roomCode);
