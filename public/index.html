@@ -266,18 +266,6 @@
 
     // Fallback in case Tailwind CDN is slow
     setTimeout(() => document.body.classList.remove('opacity-0'), 600);
-
-  app.get('/api/stats', (req, res) => {
-    const uniqueVerses = new Set(characters.map((c) => c.verse)).size;
-    res.json({
-    verses: uniqueVerses,
-    characters: characters.length,
-    systems: systems.length,
-    nerfs: nerfs.length,
-    scenarios: scenarios.length,
-  });
-});
-
     
     function createRoom() {
       const name = document.getElementById('playerNameInput').value;
