@@ -383,5 +383,149 @@
     "mechanic": "Pulls the opponent into a barren landscape filled with thousands of copied legendary weapons fired like rain.",
     "drawback": "Costs immense mana every second to stop the planet from crushing the pocket dimension."
   }
+    {
+    "id": "sys_boogie_woogie",
+    "name": "Boogie Woogie (Clap Teleportation)",
+    "verse": "Jujutsu Kaisen (Todo)",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Clapping hands instantly swaps the spatial positions of any two targets or objects with energy within range—creating disorienting combo setups.",
+    "drawback": "Requires clapping two hands (or striking an object) and deals zero direct damage on its own."
+  },
+  {
+    "id": "sys_kamui_eye",
+    "name": "Kamui (Intangibility & Dimension Snipe)",
+    "verse": "Naruto (Obito / Kakashi)",
+    "powerLevel": "High",
+    "mechanic": "Phases body parts into a pocket dimension for 5 minutes of total physical intangibility, or warps targets away via line-of-sight.",
+    "drawback": "Cannot attack while intangible, and heavy ocular strain causes severe eye bleeding after repeated warps."
+  },
+  {
+    "id": "sys_king_crimson",
+    "name": "King Crimson (Time Erase & Epitaph)",
+    "verse": "JoJo Part 5 (Diavolo)",
+    "powerLevel": "High",
+    "mechanic": "Sees 10 seconds into the future with 100% accuracy and erases up to 10 seconds of time so only the user can reposition freely.",
+    "drawback": "Cannot physically touch or damage anyone during erased time—must wait until time resumes to strike."
+  },
+  {
+    "id": "sys_ope_room",
+    "name": "Ope-Ope 'ROOM' & Shambles",
+    "verse": "One Piece (Trafalgar Law)",
+    "powerLevel": "High",
+    "mechanic": "Deploys a spherical surgical dome where the user teleports objects, swaps personalities, and slices targets painlessly without lethal cuts.",
+    "drawback": "Drains stamina rapidly the larger the ROOM is, and fails against overwhelming willpower/energy resistance."
+  },
+  {
+    "id": "sys_shadow_monarch",
+    "name": "Shadow Extraction ('Arise')",
+    "verse": "Solo Leveling (Sung Jin-Woo)",
+    "powerLevel": "High",
+    "mechanic": "Summons an army of loyal shadow soldiers from fallen foes alongside stealth cloak and shadow-swap teleportation.",
+    "drawback": "Requires defeated corpses or existing shadows to build numbers, and heavy mana drain when regenerating shadows."
+  },
+  {
+    "id": "sys_projection_magecraft",
+    "name": "Trace On — Projection Magecraft",
+    "verse": "Fate Series (Archer / Shirou)",
+    "powerLevel": "Mid",
+    "mechanic": "Analyzes any weapon on sight and instantly projects a copy imbued with the original wielder's combat history and techniques.",
+    "drawback": "Projected weapons rank down one tier and shatter if overloaded as Broken Phantasms."
+  },
+  {
+    "id": "sys_bungee_gum",
+    "name": "Bungee Gum (Rubber & Gum Aura)",
+    "verse": "Hunter x Hunter (Hisoka)",
+    "powerLevel": "Mid",
+    "mechanic": "Transmutes aura into invisible, hyper-elastic sticky threads that attach to limbs, projectiles, or terrain to yank and slingshot targets.",
+    "drawback": "Zero raw destructive boost—relies entirely on deception, terrain control, and close-quarters creativity."
+  },
+  {
+    "id": "sys_mirio_permeation",
+    "name": "Permeation (Full-Body Phasing)",
+    "verse": "My Hero Academia (Mirio Togata)",
+    "powerLevel": "Mid",
+    "mechanic": "Lets all matter, energy, and attacks pass harmlessly through the user's body, launching them out of solid ground at high speed when deactivated.",
+    "drawback": "While phased, light, air, and sound pass through them too—leaving the user blind, deaf, and unable to breathe."
+  },
+  {
+    "id": "sys_black_flame_amaterasu",
+    "name": "Amaterasu (Inextinguishable Black Flames)",
+    "verse": "Naruto (Itachi / Sasuke)",
+    "powerLevel": "High",
+    "mechanic": "Ignites whatever the user looks at with pitch-black flames as hot as the sun that burn for 7 days until the target is ashes.",
+    "drawback": "Can be dodged by supersonic blitzers before focus locks on, absorbed by energy drains, or shed via armor/skin."
+  },
+  {
+    "id": "sys_the_balance",
+    "name": "The Balance (Misfortune Redirection)",
+    "verse": "Bleach TYBW (Jugram Haschwalth)",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Takes any 'good fortune' the opponent experiences (such as dodging, blocking, or surviving a hit) and converts it into equal damage onto them.",
+    "drawback": "Only triggers reactively after the opponent gains an advantage; useless if the user gets one-shotted before activating."
+  },
+  {
+    "id": "sys_killua_godspeed",
+    "name": "Godspeed (Whirlwind & Speed of Lightning)",
+    "verse": "Hunter x Hunter (Killua)",
+    "powerLevel": "Mid",
+    "mechanic": "Programs nervous system with electricity to react automatically to hostile intent at lightning speed while delivering paralyzing shocks.",
+    "drawback": "Burns through electrical charge in under a minute, requiring external electricity to recharge."
+  },
+  {
+    "id": "sys_accel_reflection",
+    "name": "Awakened White/Black Wings",
+    "verse": "Index / Railgun (Accelerator)",
+    "powerLevel": "High",
+    "mechanic": "Manifests calculation wings that manipulate remote vectors at range without needing physical contact.",
+    "drawback": "Heavy cognitive load—emotional rage or loss of focus degrades calculation precision."
+  },
+  {
+    "id": "sys_kizaru_light",
+    "name": "Pika-Pika Light-Speed Logia",
+    "verse": "One Piece (Kizaru)",
+    "powerLevel": "High",
+    "mechanic": "Turns the user's body into intangible light—granting light-speed kicks, blinding flashes, and laser beams.",
+    "drawback": "Can only travel in straight reflective lines at full light speed and can be struck by energy-infused or conceptual attacks."
+  },
+  {
+    "id": "sys_mahoraga_wheel",
+    "name": "Eight-Handled Adaptation Wheel",
+    "verse": "Jujutsu Kaisen (Mahoraga)",
+    "powerLevel": "High",
+    "mechanic": "A floating wheel behind the user clicks after experiencing any phenomenon, gradually adapting immunity and counter-attacks to it.",
+    "drawback": "Does not grant instant immunity—a single overwhelming, unseen one-shot attack kills the user before the wheel finishes turning."
+  },
+  {
+    "id": "sys_kurapika_chains",
+    "name": "Judgment & Emperor Time Chains",
+    "verse": "Hunter x Hunter (Kurapika)",
+    "powerLevel": "Mid",
+    "mechanic": "Grants 5 specialized aura chains including instant injury healing, lie detection, and a binding chain that forces targets into a powerless state.",
+    "drawback": "Every second spent in peak Scarlet-Eye mode shaves off the user's own lifespan and causes severe fever collapse afterward."
+  },
+  {
+    "id": "sys_yhwach_almighty",
+    "name": "The Almighty (Future Sight & Rewrite)",
+    "verse": "Bleach TYBW (Yhwach)",
+    "powerLevel": "Rule-Bender",
+    "mechanic": "Sees every possible future timeline simultaneously—any power seen in the future cannot harm the user, and traps can be planted ahead of time.",
+    "drawback": "Cannot see past sensory illusions cast before activation or past retroactive timeline/memory alterations."
+  },
+  {
+    "id": "sys_escanor_sunshine",
+    "name": "Sunshine (Solar Grace & 'The One')",
+    "verse": "Seven Deadly Sins (Escanor)",
+    "powerLevel": "High",
+    "mechanic": "Power and heat radiate exponentially higher every minute, culminating in 1 minute of near-invincible 'The One' peak dominance.",
+    "drawback": "Plummets to weak, frail human stats in darkness, underground, or nighttime arenas."
+  },
+  {
+    "id": "sys_deku_gearshift",
+    "name": "Gearshift + Fa Jin Kinetic Combo",
+    "verse": "My Hero Academia (Deku)",
+    "powerLevel": "Mid",
+    "mechanic": "Stores kinetic energy through repetitive motion and ignores inertia to instantly shift speed from zero to Mach-100 blitzes.",
+    "drawback": "After 5 minutes of Gearshift, cellular oxygen deprivation paralyzes the user in place."
+  }
 
 ]
