@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VerseClash — Anime Power Scaling Card Battle</title>
+    <!-- Discord & Social Media Link Embed Preview -->
+  <meta name="theme-color" content="#f59e0b" />
+  <meta property="og:site_name" content="VERSECLASH" />
+  <meta property="og:title" content="VerseClash — Cross-Verse Anime Power-Scaling Arena" />
+  <meta property="og:description" content="Settle the agenda in real-time multiplayer battles! Draw random anime fighters, attach cross-verse power systems, survive personal handicaps & arena hazards, and let your lobby + AI Judge decide who takes the W." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://verseclash.me" />
+
   <script src="/socket.io/socket.io.js"></script>
   <script>
     const tw = document.createElement('script');
@@ -118,13 +126,17 @@
           <!-- Join Existing Room -->
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">2B. Enter 4-Letter Room Key</label>
-            <div class="flex gap-2.5">
-              <input id="roomCodeInput" type="text" maxlength="4" placeholder="ABCD"
-                class="w-32 px-4 py-3 rounded-xl bg-slate-950 border border-slate-700/90 text-center font-mono text-lg font-black uppercase tracking-widest text-amber-400 placeholder-slate-700 focus:outline-none focus:border-purple-500 transition" />
-              <button onclick="joinRoom()" class="flex-1 py-3 px-5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-extrabold tracking-wide shadow-lg shadow-purple-600/20 transition cursor-pointer">
-                Join Room
-              </button>
-            </div>
+          <div class="flex gap-2">
+          <input id="roomCodeInput" type="text" maxlength="4" placeholder="ABCD"
+            class="w-28 px-3 py-3 rounded-xl bg-slate-950 border border-slate-700/90 text-center font-mono text-lg font-black tracking-widest uppercase text-amber-300 focus:outline-none focus:border-purple-400" />
+          <button onclick="joinRoom(false)" class="flex-1 py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-extrabold text-sm shadow-lg transition cursor-pointer">
+            Join Fighter
+          </button>
+          <button onclick="joinRoom(true)" class="py-3 px-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-bold text-xs shadow transition cursor-pointer" title="Watch & Vote without fighting">
+            👁️ Spectate
+          </button>
+          </div>
+
           </div>
         </div>
 
@@ -134,13 +146,14 @@
       <!-- Mini Feature Pills -->
       <div class="grid grid-cols-3 gap-3 text-center text-xs text-slate-400">
         <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl py-2.5 px-2">
-          <span class="block font-bold text-slate-200">28 Verses</span>
-          <span>89 Anime Fighters</span>
+          <span id="statVerses" class="block font-bold text-slate-200">28+ Verses</span>
+          <span id="statChars">131 Anime Fighters</span>
         </div>
         <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl py-2.5 px-2">
-          <span class="block font-bold text-slate-200">26 Systems</span>
+          <span id="statSystems" class="block font-bold text-slate-200">48 Systems</span>
           <span>Cross-Verse Hax</span>
         </div>
+
         <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl py-2.5 px-2">
           <span class="block font-bold text-slate-200">2–8 Players</span>
           <span>Live Spectator Vote</span>
@@ -266,7 +279,7 @@
 
     // Fallback in case Tailwind CDN is slow
     setTimeout(() => document.body.classList.remove('opacity-0'), 600);
-    
+
     function createRoom() {
       const name = document.getElementById('playerNameInput').value;
       const tierFilter = document.getElementById('tierSelect').value;
@@ -274,10 +287,10 @@
       socket.emit('create_room', { name, tierFilter, drawMode });
     }
 
-    function joinRoom() {
+    function joinRoom(asSpectator = false) {
       const name = document.getElementById('playerNameInput').value;
       const code = document.getElementById('roomCodeInput').value;
-      socket.emit('join_room', { code, name });
+      socket.emit('join_room', { code, name, asSpectator });
     }
     function castVote(side) {
       socket.emit('cast_vote', { side });
@@ -477,6 +490,20 @@
             <span class="font-mono font-bold text-amber-400">${p.score} pts</span>
           </li>`)
         .join('');
+      const specs = room.spectators || [];
+      const amSpectator = specs.some((s) => s.id === myId);
+      const specHtml = `
+        <li class="mt-3 pt-3 border-t border-slate-800/80 space-y-2 list-none">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">👁️ Spectators (${specs.length})</span>
+            <button onclick="socket.emit('toggle_spectator')" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold text-amber-300 border border-slate-700 cursor-pointer">
+              ${amSpectator ? '⚔️ Join Fighters' : '👁️ Switch to Spectate'}
+            </button>
+          </div>
+          <p class="text-xs text-slate-400">${specs.length ? specs.map((s) => s.name + (s.id === myId ? ' (You)' : '')).join(', ') : 'None yet'}</p>
+        </li>`;
+      document.getElementById('playerList').insertAdjacentHTML('beforeend', specHtml);
+
 
       document.getElementById('hostControls').classList.toggle('hidden', !isHost);
       document.getElementById('btnStartGame').classList.toggle('hidden', room.phase !== 'LOBBY');
