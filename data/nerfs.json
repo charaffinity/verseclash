@@ -238,6 +238,6 @@
     "name": "5-Second End-Lag After Big Moves",
     "severity": "Moderate",
     "penalty": "Completely frozen and unable to move or guard for 5 full seconds after using any signature or high-output attack."
-  },
+  }
 
 ]
