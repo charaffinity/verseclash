@@ -30,6 +30,16 @@ try {
 } catch {
   comboLeaderboard = [];
 }
+app.get('/api/stats', (req, res) => {
+  const uniqueVerses = new Set(characters.map((c) => c.verse)).size;
+  res.json({
+    verses: uniqueVerses,
+    characters: characters.length,
+    systems: systems.length,
+    nerfs: nerfs.length,
+    scenarios: scenarios.length,
+  });
+});
 
 function saveCombos() {
   fs.writeFileSync(COMBOS_PATH, JSON.stringify(comboLeaderboard, null, 2), 'utf-8');
