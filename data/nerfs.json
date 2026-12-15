@@ -118,8 +118,8 @@
     "name": "Forgets Opponent Every 15 Seconds",
     "severity": "Tactical",
     "penalty": "Every 15 seconds, forgets why they are fighting and who their opponent is, resetting their battle strategy."
-  }
-    {
+  },
+  {
     "id": "nerf_no_left_turns",
     "name": "Zoolander Syndrome (No Left Turns)",
     "severity": "Tactical",
