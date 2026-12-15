@@ -191,7 +191,7 @@
     "tag": "STAKES",
     "effect": "Transformations and charge-up moves are skipped—both fighters start at 100% peak output, and whoever holds center stage after 30 seconds wins."
   },
-    {
+  {
     "id": "scen_namek_lava",
     "name": "Erupting Volcanic Caldera",
     "tag": "ENVIRONMENT",
