@@ -220,15 +220,22 @@
 
           <div id="winnerBanner" class="hidden p-3.5 rounded-xl bg-amber-500/20 border border-amber-400 text-center font-black text-lg text-amber-300 shadow"></div>
             <div id="aiJudgeBox" class="hidden rounded-2xl p-4 border border-indigo-400/50 bg-indigo-950/30 space-y-2 text-left">
-            <div class="flex items-center justify-between">
-              <span class="text-[11px] font-black uppercase tracking-widest text-indigo-300">🤖 AI Power-Scaling Breakdown</span>
-              <button id="btnAskAi" type="button" onclick="socket.emit('ask_ai_judge')"
-                class="px-3 py-1 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-white font-extrabold text-xs shadow transition cursor-pointer">
-                Reveal AI Verdict
-              </button>
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span class="text-[11px] font-black uppercase tracking-widest text-indigo-300">🤖 AI Power-Scaling Breakdown</span>
+            <div class="flex items-center gap-2">
+            <button id="btnShareDiscord" type="button" onclick="shareMatchupToDiscord()"
+              class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-amber-300 font-extrabold text-xs shadow transition cursor-pointer">
+              📋 Share Recap
+            </button>
+            <button id="btnAskAi" type="button" onclick="socket.emit('ask_ai_judge')"
+              class="px-3 py-1 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-white font-extrabold text-xs shadow transition cursor-pointer">
+              Reveal AI Verdict
+            </button>
             </div>
+            </div>
+
             <div id="aiVerdictText" class="hidden text-xs text-slate-200 whitespace-pre-line leading-relaxed pt-1 border-t border-indigo-500/30"></div>
-          </div>
+            </div>
 
           <!-- SHARED 3RD DECK: SCENARIO / ARENA CARD -->
           <div id="scenarioBanner" class="rounded-2xl p-4 border border-dashed border-cyan-500/40 bg-cyan-950/15 text-center">
@@ -298,6 +305,55 @@
     function castVote(side) {
       socket.emit('cast_vote', { side });
     }
+
+        let latestRoomState = null;
+
+    function shareMatchupToDiscord() {
+      if (!latestRoomState || !latestRoomState.matchup) return;
+      const m = latestRoomState.matchup;
+      const p1 = m.p1 || {};
+      const p2 = m.p2 || {};
+      const v1 = Object.values(m.votes || {}).filter((v) => v === 'p1').length;
+      const v2 = Object.values(m.votes || {}).filter((v) => v === 'p2').length;
+      const totalVotes = v1 + v2;
+      const p1Pct = totalVotes ? Math.round((v1 / totalVotes) * 100) : 0;
+      const p2Pct = totalVotes ? Math.round((v2 / totalVotes) * 100) : 0;
+
+      const p1Tag = m.winner === 'p1' ? ` (🏆 WINNER${totalVotes ? ` — ${p1Pct}% Votes` : ''})` : (totalVotes ? ` (${p1Pct}% Votes)` : '');
+      const p2Tag = m.winner === 'p2' ? ` (🏆 WINNER${totalVotes ? ` — ${p2Pct}% Votes` : ''})` : (totalVotes ? ` (${p2Pct}% Votes)` : '');
+
+      const lines = [
+        `**⚔️ VERSECLASH — ROUND ${latestRoomState.round || 1} RECAP**`,
+        m.scenarioCard ? `**🏟️ Arena:** *${m.scenarioCard.name}*` : '',
+        '',
+        `**🔴 Corner 1 — ${p1.name || 'Player 1'}${p1Tag}**`,
+        `• **Fighter:** ${p1.charCard?.name || 'Unknown'}`,
+        `• **System:** ${p1.sysCard?.name || 'None'}`,
+        `• **Handicap:** *${p1.nerfCard?.name || 'None'}*`,
+        '',
+        `**🔵 Corner 2 — ${p2.name || 'Player 2'}${p2Tag}**`,
+        `• **Fighter:** ${p2.charCard?.name || 'Unknown'}`,
+        `• **System:** ${p2.sysCard?.name || 'None'}`,
+        `• **Handicap:** *${p2.nerfCard?.name || 'None'}*`,
+      ];
+
+      if (m.aiVerdict) {
+        const cleanVerdict = m.aiVerdict.replace(/\s+/g, ' ').trim().slice(0, 280);
+        lines.push('', `**⚖️ AI Judge:** *${cleanVerdict}${m.aiVerdict.length > 280 ? '...' : ''}*`);
+      }
+
+      lines.push('', `🔥 **Settle your own agenda:** https://verseclash.me`);
+
+      navigator.clipboard.writeText(lines.filter((l) => l !== null).join('\n')).then(() => {
+        const btn = document.getElementById('btnShareDiscord');
+        if (btn) {
+          const orig = btn.innerHTML;
+          btn.innerHTML = '✅ Copied for Discord!';
+          setTimeout(() => (btn.innerHTML = orig), 2200);
+        }
+      });
+    }
+
 
     function sendChat(e) {
       e.preventDefault();
@@ -483,6 +539,7 @@
     }
 
     function renderRoom(room) {
+      latestRoomState = room;
       const isHost = room.hostId === myId;
 
 
