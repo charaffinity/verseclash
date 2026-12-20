@@ -74,11 +74,15 @@ app.post('/api/save-clash', express.json(), (req, res) => {
   res.json({ id });
 });
 
+function clip(str, max) {
+  const s = String(str || '');
+  return s.length > max ? s.slice(0, max - 1).trim() + '…' : s;
+}
+
 app.get('/og-card/:id.png', async (req, res) => {
   const data = clashSnapshots.get(req.params.id);
   if (!data) return res.status(404).end();
 
-  // Fetch both character portraits as base64 so they render inside the card
   async function toDataUri(url) {
     if (!url) return '';
     try {
@@ -93,53 +97,79 @@ app.get('/og-card/:id.png', async (req, res) => {
   }
 
   const [img1, img2] = await Promise.all([toDataUri(data.img1), toDataUri(data.img2)]);
+  const font = "font-family='Arial, Helvetica, sans-serif'";
 
-  const svg = `<svg width="900" height="470" xmlns="http://www.w3.org/2000/svg">
-    <rect width="900" height="470" rx="18" fill="#070b14"/>
-    <rect x="14" y="14" width="872" height="442" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  const svg = `<svg width="960" height="520" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <clipPath id="clip1"><rect x="44" y="132" width="118" height="154" rx="10"/></clipPath>
+      <clipPath id="clip2"><rect x="512" y="132" width="118" height="154" rx="10"/></clipPath>
+    </defs>
+
+    <!-- Outer Frame -->
+    <rect width="960" height="520" rx="20" fill="#060913"/>
+    <rect x="12" y="12" width="936" height="496" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
 
     <!-- Top Arena Bar -->
-    <rect x="28" y="26" width="844" height="48" rx="10" fill="#082f49" stroke="#0284c7" stroke-width="1.5"/>
-    <text x="44" y="55" fill="#bae6fd" font-family="sans-serif" font-size="16" font-weight="bold">🏟️ ARENA: ${escHtml(data.arena)}</text>
-    <text x="856" y="55" text-anchor="end" fill="#fbbf24" font-family="sans-serif" font-size="14" font-weight="bold">ROUND ${escHtml(data.r)} • VERSECLASH.ME</text>
+    <rect x="26" y="24" width="908" height="52" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+    <text x="44" y="56" fill="#e0f2fe" ${font} font-size="18" font-weight="bold">ARENA: ${escHtml(clip(data.arena, 44))}</text>
+    <text x="916" y="56" text-anchor="end" fill="#fbbf24" ${font} font-size="16" font-weight="bold">ROUND ${escHtml(data.r)} • VERSECLASH.ME</text>
 
     <!-- Corner 1 Card -->
-    <rect x="28" y="88" width="405" height="354" rx="12" fill="#090d16" stroke="${data.w === 'p1' ? '#fbbf24' : '#ef4444'}" stroke-width="2.5"/>
-    <text x="44" y="114" fill="#f87171" font-family="sans-serif" font-size="13" font-weight="bold">🔴 ${escHtml(data.n1)} ${data.w === 'p1' ? '🏆 WINNER' : ''}</text>
-    ${img1 ? `<image href="${img1}" x="44" y="124" width="110" height="145" preserveAspectRatio="xMidYMid slice"/>` : ''}
-    <text x="168" y="152" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">${escHtml(data.c1)}</text>
-    <text x="168" y="176" fill="#94a3b8" font-family="sans-serif" font-size="13">${escHtml(data.f1)}</text>
-    <rect x="44" y="284" width="373" height="64" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
-    <text x="56" y="306" fill="#a5b4fc" font-family="sans-serif" font-size="11" font-weight="bold">+ POWER SYSTEM</text>
-    <text x="56" y="330" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.s1)}</text>
-    <rect x="44" y="360" width="373" height="64" rx="8" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.5"/>
-    <text x="56" y="382" fill="#fda4af" font-family="sans-serif" font-size="11" font-weight="bold">⚠️ PERSONAL HANDICAP</text>
-    <text x="56" y="406" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.h1)}</text>
+    <rect x="26" y="90" width="434" height="402" rx="14" fill="#090d16" stroke="${data.w === 'p1' ? '#fbbf24' : '#ef4444'}" stroke-width="3"/>
+    <circle cx="48" cy="113" r="6" fill="#ef4444"/>
+    <text x="62" y="119" fill="#fca5a5" ${font} font-size="16" font-weight="bold">${escHtml(clip(data.n1, 20))} ${data.w === 'p1' ? '★ WINNER' : ''}</text>
+
+    <rect x="44" y="132" width="118" height="154" rx="10" fill="#1e293b"/>
+    ${img1 ? `<image href="${img1}" x="44" y="132" width="118" height="154" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip1)"/>` : ''}
+    <rect x="44" y="132" width="118" height="154" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+    <text x="176" y="166" fill="#ffffff" ${font} font-size="24" font-weight="bold">${escHtml(clip(data.c1, 20))}</text>
+    <text x="176" y="194" fill="#cbd5e1" ${font} font-size="15">${escHtml(clip(data.f1, 28))}</text>
+    ${data.w === 'p1' ? `<rect x="176" y="212" width="118" height="28" rx="6" fill="#f59e0b"/><text x="235" y="231" text-anchor="middle" fill="#020617" ${font} font-size="13" font-weight="bold">VICTORY</text>` : ''}
+
+    <rect x="44" y="302" width="398" height="80" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
+    <text x="58" y="326" fill="#a5b4fc" ${font} font-size="13" font-weight="bold">+ POWER SYSTEM</text>
+    <text x="58" y="358" fill="#ffffff" ${font} font-size="19" font-weight="bold">${escHtml(clip(data.s1, 32))}</text>
+
+    <rect x="44" y="394" width="398" height="80" rx="10" fill="#310b16" stroke="#fb7185" stroke-width="2"/>
+    <text x="58" y="418" fill="#fda4af" ${font} font-size="13" font-weight="bold">! PERSONAL HANDICAP</text>
+    <text x="58" y="450" fill="#ffffff" ${font} font-size="19" font-weight="bold">${escHtml(clip(data.h1, 32))}</text>
 
     <!-- VS Badge -->
-    <circle cx="450" cy="265" r="22" fill="#f59e0b"/>
-    <text x="450" y="271" text-anchor="middle" fill="#020617" font-family="sans-serif" font-size="15" font-weight="900">VS</text>
+    <circle cx="480" cy="290" r="24" fill="#f59e0b" stroke="#060913" stroke-width="4"/>
+    <text x="480" y="296" text-anchor="middle" fill="#020617" ${font} font-size="17" font-weight="bold">VS</text>
 
     <!-- Corner 2 Card -->
-    <rect x="467" y="88" width="405" height="354" rx="12" fill="#090d16" stroke="${data.w === 'p2' ? '#fbbf24' : '#3b82f6'}" stroke-width="2.5"/>
-    <text x="483" y="114" fill="#60a5fa" font-family="sans-serif" font-size="13" font-weight="bold">🔵 ${escHtml(data.n2)} ${data.w === 'p2' ? '🏆 WINNER' : ''}</text>
-    ${img2 ? `<image href="${img2}" x="483" y="124" width="110" height="145" preserveAspectRatio="xMidYMid slice"/>` : ''}
-    <text x="607" y="152" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">${escHtml(data.c2)}</text>
-    <text x="607" y="176" fill="#94a3b8" font-family="sans-serif" font-size="13">${escHtml(data.f2)}</text>
-    <rect x="483" y="284" width="373" height="64" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
-    <text x="495" y="306" fill="#a5b4fc" font-family="sans-serif" font-size="11" font-weight="bold">+ POWER SYSTEM</text>
-    <text x="495" y="330" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.s2)}</text>
-    <rect x="483" y="360" width="373" height="64" rx="8" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.5"/>
-    <text x="495" y="382" fill="#fda4af" font-family="sans-serif" font-size="11" font-weight="bold">⚠️ PERSONAL HANDICAP</text>
-    <text x="495" y="406" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.h2)}</text>
+    <rect x="500" y="90" width="434" height="402" rx="14" fill="#090d16" stroke="${data.w === 'p2' ? '#fbbf24' : '#3b82f6'}" stroke-width="3"/>
+    <circle cx="522" cy="113" r="6" fill="#3b82f6"/>
+    <text x="536" y="119" fill="#93c5fd" ${font} font-size="16" font-weight="bold">${escHtml(clip(data.n2, 20))} ${data.w === 'p2' ? '★ WINNER' : ''}</text>
+
+    <rect x="518" y="132" width="118" height="154" rx="10" fill="#1e293b"/>
+    ${img2 ? `<image href="${img2}" x="518" y="132" width="118" height="154" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip2)"/>` : ''}
+    <rect x="518" y="132" width="118" height="154" rx="10" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+    <text x="650" y="166" fill="#ffffff" ${font} font-size="24" font-weight="bold">${escHtml(clip(data.c2, 20))}</text>
+    <text x="650" y="194" fill="#cbd5e1" ${font} font-size="15">${escHtml(clip(data.f2, 28))}</text>
+    ${data.w === 'p2' ? `<rect x="650" y="212" width="118" height="28" rx="6" fill="#f59e0b"/><text x="709" y="231" text-anchor="middle" fill="#020617" ${font} font-size="13" font-weight="bold">VICTORY</text>` : ''}
+
+    <rect x="518" y="302" width="398" height="80" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
+    <text x="532" y="326" fill="#a5b4fc" ${font} font-size="13" font-weight="bold">+ POWER SYSTEM</text>
+    <text x="532" y="358" fill="#ffffff" ${font} font-size="19" font-weight="bold">${escHtml(clip(data.s2, 32))}</text>
+
+    <rect x="518" y="394" width="398" height="80" rx="10" fill="#310b16" stroke="#fb7185" stroke-width="2"/>
+    <text x="532" y="418" fill="#fda4af" ${font} font-size="13" font-weight="bold">! PERSONAL HANDICAP</text>
+    <text x="532" y="450" fill="#ffffff" ${font} font-size="19" font-weight="bold">${escHtml(clip(data.h2, 32))}</text>
   </svg>`;
 
-  const resvg = new Resvg(svg);
+  const resvg = new Resvg(svg, {
+    fitTo: { mode: 'width', value: 1920 },
+  });
   const pngBuffer = resvg.render().asPng();
   res.setHeader('Content-Type', 'image/png');
   res.setHeader('Cache-Control', 'public, max-age=86400');
   res.send(pngBuffer);
 });
+
 
 app.get('/c/:id', (req, res) => {
   const data = clashSnapshots.get(req.params.id);
