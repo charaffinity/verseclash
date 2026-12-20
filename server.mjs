@@ -2,6 +2,8 @@ import 'dotenv/config';
 import express from 'express';
 import { createServer } from 'http';
 import { Server } from 'socket.io';
+import crypto from 'crypto';
+import { Resvg } from '@resvg/resvg-js';
 import fs from 'fs';
 import path from 'path';
 import { GoogleGenAI } from '@google/genai';
@@ -59,33 +61,93 @@ function escHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
-app.get('/clash', (req, res) => {
-  const {
-    r = '1',
-    arena = 'Random Arena',
-    n1 = 'Corner 1',
-    c1 = 'Fighter 1',
-    s1 = 'None',
-    h1 = 'None',
-    n2 = 'Corner 2',
-    c2 = 'Fighter 2',
-    s2 = 'None',
-    h2 = 'None',
-    w = '',
-    v = '',
-  } = req.query;
+const clashSnapshots = new Map();
 
-  const p1Badge = w === 'p1' ? ' 🏆' : '';
-  const p2Badge = w === 'p2' ? ' 🏆' : '';
-  const title = `⚔️ ${c1}${p1Badge} vs ${c2}${p2Badge} — Round ${r}`;
+app.post('/api/save-clash', express.json(), (req, res) => {
+  const id = crypto.randomBytes(3).toString('hex'); // e.g., "a8f92b"
+  clashSnapshots.set(id, { ...req.body, createdAt: Date.now() });
+  // Keep memory clean (max 500 recent clashes)
+  if (clashSnapshots.size > 500) {
+    const oldestKey = clashSnapshots.keys().next().value;
+    clashSnapshots.delete(oldestKey);
+  }
+  res.json({ id });
+});
 
-  const descLines = [
-    `🏟️ Arena: ${arena}`,
-    `🔴 ${n1}: ${c1} | ${s1} | Nerf: ${h1}`,
-    `🔵 ${n2}: ${c2} | ${s2} | Nerf: ${h2}`,
-  ];
-  if (v) descLines.push(`⚖️ AI Judge: ${v}`);
-  const description = descLines.join('\n');
+app.get('/og-card/:id.png', async (req, res) => {
+  const data = clashSnapshots.get(req.params.id);
+  if (!data) return res.status(404).end();
+
+  // Fetch both character portraits as base64 so they render inside the card
+  async function toDataUri(url) {
+    if (!url) return '';
+    try {
+      const fullUrl = url.startsWith('http') ? url : `http://localhost:${PORT}${url}`;
+      const r = await fetch(fullUrl);
+      const buf = Buffer.from(await r.arrayBuffer());
+      const mime = r.headers.get('content-type') || 'image/jpeg';
+      return `data:${mime};base64,${buf.toString('base64')}`;
+    } catch {
+      return '';
+    }
+  }
+
+  const [img1, img2] = await Promise.all([toDataUri(data.img1), toDataUri(data.img2)]);
+
+  const svg = `<svg width="900" height="470" xmlns="http://www.w3.org/2000/svg">
+    <rect width="900" height="470" rx="18" fill="#070b14"/>
+    <rect x="14" y="14" width="872" height="442" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+    <!-- Top Arena Bar -->
+    <rect x="28" y="26" width="844" height="48" rx="10" fill="#082f49" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="44" y="55" fill="#bae6fd" font-family="sans-serif" font-size="16" font-weight="bold">🏟️ ARENA: ${escHtml(data.arena)}</text>
+    <text x="856" y="55" text-anchor="end" fill="#fbbf24" font-family="sans-serif" font-size="14" font-weight="bold">ROUND ${escHtml(data.r)} • VERSECLASH.ME</text>
+
+    <!-- Corner 1 Card -->
+    <rect x="28" y="88" width="405" height="354" rx="12" fill="#090d16" stroke="${data.w === 'p1' ? '#fbbf24' : '#ef4444'}" stroke-width="2.5"/>
+    <text x="44" y="114" fill="#f87171" font-family="sans-serif" font-size="13" font-weight="bold">🔴 ${escHtml(data.n1)} ${data.w === 'p1' ? '🏆 WINNER' : ''}</text>
+    ${img1 ? `<image href="${img1}" x="44" y="124" width="110" height="145" preserveAspectRatio="xMidYMid slice"/>` : ''}
+    <text x="168" y="152" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">${escHtml(data.c1)}</text>
+    <text x="168" y="176" fill="#94a3b8" font-family="sans-serif" font-size="13">${escHtml(data.f1)}</text>
+    <rect x="44" y="284" width="373" height="64" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="56" y="306" fill="#a5b4fc" font-family="sans-serif" font-size="11" font-weight="bold">+ POWER SYSTEM</text>
+    <text x="56" y="330" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.s1)}</text>
+    <rect x="44" y="360" width="373" height="64" rx="8" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="56" y="382" fill="#fda4af" font-family="sans-serif" font-size="11" font-weight="bold">⚠️ PERSONAL HANDICAP</text>
+    <text x="56" y="406" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.h1)}</text>
+
+    <!-- VS Badge -->
+    <circle cx="450" cy="265" r="22" fill="#f59e0b"/>
+    <text x="450" y="271" text-anchor="middle" fill="#020617" font-family="sans-serif" font-size="15" font-weight="900">VS</text>
+
+    <!-- Corner 2 Card -->
+    <rect x="467" y="88" width="405" height="354" rx="12" fill="#090d16" stroke="${data.w === 'p2' ? '#fbbf24' : '#3b82f6'}" stroke-width="2.5"/>
+    <text x="483" y="114" fill="#60a5fa" font-family="sans-serif" font-size="13" font-weight="bold">🔵 ${escHtml(data.n2)} ${data.w === 'p2' ? '🏆 WINNER' : ''}</text>
+    ${img2 ? `<image href="${img2}" x="483" y="124" width="110" height="145" preserveAspectRatio="xMidYMid slice"/>` : ''}
+    <text x="607" y="152" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">${escHtml(data.c2)}</text>
+    <text x="607" y="176" fill="#94a3b8" font-family="sans-serif" font-size="13">${escHtml(data.f2)}</text>
+    <rect x="483" y="284" width="373" height="64" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="495" y="306" fill="#a5b4fc" font-family="sans-serif" font-size="11" font-weight="bold">+ POWER SYSTEM</text>
+    <text x="495" y="330" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.s2)}</text>
+    <rect x="483" y="360" width="373" height="64" rx="8" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="495" y="382" fill="#fda4af" font-family="sans-serif" font-size="11" font-weight="bold">⚠️ PERSONAL HANDICAP</text>
+    <text x="495" y="406" fill="#f8fafc" font-family="sans-serif" font-size="15" font-weight="bold">${escHtml(data.h2)}</text>
+  </svg>`;
+
+  const resvg = new Resvg(svg);
+  const pngBuffer = resvg.render().asPng();
+  res.setHeader('Content-Type', 'image/png');
+  res.setHeader('Cache-Control', 'public, max-age=86400');
+  res.send(pngBuffer);
+});
+
+app.get('/c/:id', (req, res) => {
+  const data = clashSnapshots.get(req.params.id);
+  if (!data) return res.redirect('/');
+
+  const title = `⚔️ ${data.c1} vs ${data.c2} — Round ${data.r}`;
+  const desc = `🏟️ ${data.arena}\n🔴 ${data.n1}: ${data.c1} (${data.s1})\n🔵 ${data.n2}: ${data.c2} (${data.s2})`;
+  const imgUrl = `https://verseclash.me/og-card/${req.params.id}.png`;
 
   res.send(`<!DOCTYPE html>
 <html lang="en">
@@ -95,17 +157,16 @@ app.get('/clash', (req, res) => {
   <meta name="theme-color" content="#f59e0b" />
   <meta property="og:site_name" content="VERSECLASH — Click to Play" />
   <meta property="og:title" content="${escHtml(title)}" />
-  <meta property="og:description" content="${escHtml(description)}" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://verseclash.me/" />
+  <meta property="og:description" content="${escHtml(desc)}" />
+  <meta property="og:image" content="${imgUrl}" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta http-equiv="refresh" content="0;url=/" />
   <script>window.location.replace("/");</script>
 </head>
-<body style="background:#020617;color:#f8fafc;font-family:sans-serif;padding:2rem;">
-  <p>Redirecting to <a href="/" style="color:#fbbf24;">VerseClash</a>...</p>
-</body>
+<body style="background:#020617;color:#f8fafc;">Redirecting to VerseClash...</body>
 </html>`);
 });
+
 
 const rooms = new Map();
 
