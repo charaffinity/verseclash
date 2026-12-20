@@ -314,7 +314,7 @@
     "verse": "Fate Series",
     "tier": "A",
     "anilistSearch": "ORT",
-    "image": "https://nocookie.net",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b242472-xmdRRitMuZnF.png",
     "kit": [
       "Crystal Valley environment overwriting",
       "Absorbs and replicates abilities of anything it consumes",
@@ -537,8 +537,8 @@
     "form": "Prime / Hachinosu",
     "verse": "One Piece",
     "tier": "B",
-    "anilistSearch": "Garp Monkey D.",
-    "image": "https://anilist.co",
+    "anilistSearch": "",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8064-dPltKaZ8RAsj.jpg",
     "kit": [
       "Galaxy Impact pure Haki shockwave punches",
       "Zero Devil Fruit reliance (immune to sea/fruit nerfs)",
@@ -733,8 +733,8 @@
     "form": "Wonder of U",
     "verse": "JoJo (All Parts)",
     "tier": "B",
-    "anilistSearch": "Tooru",
-    "image": "https://anilist.co",
+    "anilistSearch": "",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b167307-lmxQAm3S3z1A.png",
     "kit": [
       "Automatic lethal Calamity triggers on anyone who 'pursues' him",
       "Ordinary raindrops/objects hit with fatal force",
@@ -1985,6 +1985,314 @@
       "Grip strength explodes limbs like overripe fruit; punches shatter armored cars",
       "Refuses to dodge or block out of yakuza pride",
       "Survives sniper rounds and continues standing"
+    ]
+  },
+  {
+    "id": "dbs_black_frieza",
+    "name": "Frieza (Black)",
+    "form": "Black Frieza (10-Year Hyperbolic Training)",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "Frieza",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3694-bDfOdSSdFfPv.png",
+    "kit": [
+      "One-shotted True Ultra Instinct Goku & Ultra Ego Vegeta simultaneously",
+      "Casually obliterated Gas at full wish-amplified power",
+      "Sadistic precision & planet-busting telekinesis"
+    ]
+  },
+  {
+    "id": "dbs_beast_gohan",
+    "name": "Son Gohan (Beast)",
+    "form": "Gohan Beast (Awakened Potential)",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtcTFSmb02lpeIRoShEgyD7cVyZWL5l01Dc80jAUEAQ&s=10",
+    "kit": [
+      "Special Beam Cannon pierced Cell Max's core & rivaled MUI Goku",
+      "Explosive ki aura deflects point-blank super-heavy strikes",
+      "Gains exponential power spikes when pushed by rage"
+    ]
+  },
+  {
+    "id": "dbs_orange_piccolo",
+    "name": "Piccolo (Orange)",
+    "form": "Orange Piccolo (Shenron's Extra Gift)",
+    "verse": "Dragon Ball Super",
+    "tier": "A",
+    "anilistSearch": "",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2dMkgKuwtJ3PEP3ZGkNgVZtPehnF_hAeKmOvfmhNmEw&s=10",
+    "kit": [
+      "Giant Namekian form & Gamma-tier cosmic physicals",
+      "Regenerates severed limbs instantly & stretches arms across arenas",
+      "Master battle tactician with Special Beam Cannon & Hellzone Grenade"
+    ]
+  },
+  {
+    "id": "se_shinigami",
+    "name": "Lord Death (Shinigami)",
+    "form": "Prime Shinigami (Death City Anchor)",
+    "verse": "Soul Eater",
+    "tier": "A",
+    "anilistSearch": "Shinigami",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/8457.jpg",
+    "kit": [
+      "Soul Wavelength blankets an entire city & suppresses madness",
+      "Reaper Chop & Death Cannon with Death Scythe Spirit Albarn",
+      "Anchored to Death City unless he severs his own soul roots"
+    ]
+  },
+  {
+    "id": "se_asura",
+    "name": "Asura",
+    "form": "The Kishin (Madness of Fear)",
+    "verse": "Soul Eater",
+    "tier": "A",
+    "anilistSearch": "Asura",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/77495-81D8lngS6l3G.png",
+    "kit": [
+      "Radiates global Madness Wavelength that induces paralysis & insanity",
+      "Vajra vajra-beams, skin-scarf armor & regeneration from fear itself",
+      "Vulnerable to pure Courage Wavelengths"
+    ]
+  },
+  {
+    "id": "precure_supreme",
+    "name": "Cure Supreme",
+    "form": "Primordial Destruction & Creation Avatar",
+    "verse": "Pretty Cure",
+    "tier": "A",
+    "anilistSearch": "Cure Supreme",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b309653-ydeuiia4ApUn.png",
+    "kit": [
+      "Erased and recreated the entire PreCure multiverse & All Stars roster",
+      "Overwhelming cosmic energy beams & reality-rewriting barriers",
+      "Emotional vulnerability when confronted with genuine bonds"
+    ]
+  },
+  {
+    "id": "precure_felice",
+    "name": "Cure Felice",
+    "form": "Kotoha Hanami (Mother Rapapa Inheritance)",
+    "verse": "Pretty Cure",
+    "tier": "A",
+    "anilistSearch": "Kotoha Hanami",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125937-b2lUbMueV50k.png",
+    "kit": [
+      "Channels Mother Rapapa's creation magic capable of restoring worlds",
+      "Emerald Reincarnation purifies chaos & cosmic threats",
+      "Reality-altering Linkle Smartbook spells"
+    ]
+  },
+  {
+    "id": "op_imu",
+    "name": "St. Nerona Imu",
+    "form": "Sovereign of the Empty Throne (Shadow Silhouette)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Imu",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128130-X9N46ajhSMOi.png",
+    "kit": [
+      "Commands the Five Elders, ancient weapon Mother Flame & demonic shadow tendrils",
+      "Devours fire attacks & grants immortality/telepathy to subordinates",
+      "True combat body & weaknesses remain shrouded in mystery"
+    ]
+  },
+  {
+    "id": "op_rocks",
+    "name": "Rocks D. Xebec",
+    "form": "Captain of the Rocks Pirates (God Valley Prime)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Rocks D. Xebec",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b146411-1cWXsUjauDEU.png",
+    "kit": [
+      "Required both Gol D. Roger & Monkey D. Garp teaming up to defeat",
+      "Commanded prime Whitebeard, Big Mom, Kaido & Shiki on one crew",
+      "Overwhelming Conqueror's Haki & ruthless ambition"
+    ]
+  },
+  {
+    "id": "eminence_cid",
+    "name": "Cid Kagenou (Shadow)",
+    "form": "Shadow Garden Eminence (I Am Atomic)",
+    "verse": "The Eminence in Shadow",
+    "tier": "B",
+    "anilistSearch": "Cid Kagenou",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136837-3WR22FYet8Hv.jpg",
+    "kit": [
+      "'I Am Atomic' magic nuke vaporizes entire cities & illuminates the sky",
+      "Slime suit conducts 99% magic efficiency & shapeshifts into blades",
+      "Absurd swordsmanship & accidental 4D luck—always prioritizes looking cool"
+    ]
+  },
+  {
+    "id": "op_hancock",
+    "name": "Boa Hancock",
+    "form": "Pirate Empress (Mero Mero no Mi)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Boa Hancock",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png",
+    "kit": [
+      "Love-Love Beam & Slave Arrow petrify anyone feeling attraction or emotion",
+      "Perfume Femur kicks turn even inanimate objects & Pacifistas to stone",
+      "All three Haki types & Salome serpent partner"
+    ]
+  },
+  {
+    "id": "op_bonney",
+    "name": "Jewelry Bonney",
+    "form": "Toshi Toshi no Mi (Distorted Future: Nika)",
+    "verse": "One Piece",
+    "tier": "B",
+    "anilistSearch": "Jewelry Bonney",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png",
+    "kit": [
+      "Distorted Future transforms her into any imagined timeline—including Sun God Nika",
+      "Ages opponents into helpless infants or frail seniors on contact",
+      "Power scales directly with her belief & imagination"
+    ]
+  },
+  {
+    "id": "se_maka",
+    "name": "Maka Albarn",
+    "form": "Black Blood Dress + Soul Evans (Death Scythe)",
+    "verse": "Soul Eater",
+    "tier": "B",
+    "anilistSearch": "Maka Albarn",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png",
+    "kit": [
+      "Kishin Hunter & Genie Hunter wavelengths obliterate evil & immortal souls",
+      "Black Blood Dress grants flight, armor & sonic resonance",
+      "Soul Perception reads opponent's exact soul traits & movements"
+    ]
+  },
+  {
+    "id": "se_blackstar",
+    "name": "Black Star",
+    "form": "Shadow Star (Tsubaki Uncanny Sword)",
+    "verse": "Soul Eater",
+    "tier": "B",
+    "anilistSearch": "Black Star",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8464-oKu98OyJ3eZt.png",
+    "kit": [
+      "Catches laser beams barehanded & fights on par with Kishin-level gods",
+      "Shadow Star shadow-clones, Speed Star blitzes & Tsubaki's Demon Shadow forms",
+      "Loud, prideful ego refuses stealth despite being an assassin"
+    ]
+  },
+  {
+    "id": "se_kid",
+    "name": "Death the Kid",
+    "form": "Lines of Sanzu Connected (Liz & Patty)",
+    "verse": "Soul Eater",
+    "tier": "B",
+    "anilistSearch": "Death the Kid",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png",
+    "kit": [
+      "Full Shinigami awakening with all three Lines of Sanzu connected",
+      "Death Cannon twin-pistol blasts & Beelzebub hoverboard mobility",
+      "Will suffer a complete mental breakdown if anything is asymmetrical"
+    ]
+  },
+  {
+    "id": "precure_black_white",
+    "name": "Cure Black & Cure White",
+    "form": "Emissaries of Light (Marble Screw Max)",
+    "verse": "Pretty Cure",
+    "tier": "B",
+    "anilistSearch": "Nagisa Misumi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5449-WuRbQ6t5j9cx.png",
+    "kit": [
+      "Brutal hand-to-hand martial arts brawlers who tank mountain-shattering blows",
+      "Marble Screw Max & Rainbow Storm obliterate Dark Zone generals",
+      "Must hold hands to unleash their strongest finisher beams"
+    ]
+  },
+  {
+    "id": "precure_grace",
+    "name": "Cure Grace",
+    "form": "Nodoka Hanadera (Special Healin' Style)",
+    "verse": "Pretty Cure",
+    "tier": "B",
+    "anilistSearch": "Nodoka Hanadera",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b155443-U13e82men4xt.jpg",
+    "kit": [
+      "Healing Oasis & Miracle Healing Flower purify planetary-scale corruption",
+      "Unbreakable willpower & vitality despite past illness",
+      "Elemental Bottle summons (Fire, Water, Leaf, Lightning)"
+    ]
+  },
+  {
+    "id": "ff_joker",
+    "name": "Joker",
+    "form": "Dark Hero (52-Card Pyrokinesis & Adolla Link)",
+    "verse": "Fire Force",
+    "tier": "C",
+    "anilistSearch": "Joker",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135385-gfcFoxReUVzq.png",
+    "kit": [
+      "Razor-sharp exploding playing cards & explosive smoke-cloud illusions",
+      "Adolla Link perception grants split-second precognitive combat reflexes",
+      "Unpredictable rogue who fights dirty with blind-spot ambushes"
+    ]
+  },
+  {
+    "id": "op_buggy",
+    "name": "Buggy the Clown",
+    "form": "Emperor of the Sea (Bara Bara no Mi)",
+    "verse": "One Piece",
+    "tier": "C",
+    "anilistSearch": "Buggy",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png",
+    "kit": [
+      "100% immune to all slashing & cutting attacks (even Haki-infused blades)",
+      "Special Muggy Balls pack town-level explosive firepower in a tiny pellet",
+      "Fails upward through sheer bluffing & Cross Guild notoriety"
+    ]
+  },
+  {
+    "id": "precure_peace",
+    "name": "Cure Peace",
+    "form": "Yayoi Kise (Peace Thunder)",
+    "verse": "Pretty Cure",
+    "tier": "C",
+    "anilistSearch": "Yayoi Kise",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b53673-hD7tmBsozVL6.png",
+    "kit": [
+      "High-voltage Peace Thunder lightning bolts & electric barriers",
+      "Superhuman Cure agility & shockwave strikes",
+      "Timid crybaby personality until cornered"
+    ]
+  },
+  {
+    "id": "precure_marine",
+    "name": "Cure Marine",
+    "form": "Erika Kurumi (Marine Shoot)",
+    "verse": "Pretty Cure",
+    "tier": "C",
+    "anilistSearch": "Erika Kurumi",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29699-ypkICccTVFjc.png",
+    "kit": [
+      "High-pressure water cannons, Marine Dynamite & Blue Forte Wave",
+      "Hyperactive, unpredictable rushdown style",
+      "Low defense when overextending"
+    ]
+  },
+  {
+    "id": "op_usopp",
+    "name": "Usopp",
+    "form": "God Usopp (Kabuto Slingshot & Observation Haki)",
+    "verse": "One Piece",
+    "tier": "C",
+    "anilistSearch": "Usopp",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
+    "kit": [
+      "Long-range Observation Haki sniping from miles away",
+      "Pop Green carnivorous plants, Impact Wolf & 10-Ton Hammer bluffs",
+      "Normal human durability—relies 100% on traps, terrain & gadgets"
     ]
   }
 ]
