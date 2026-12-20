@@ -51,6 +51,61 @@ app.get('/api/stats', (req, res) => {
     systems: systems.length,
   });
 });
+function escHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+app.get('/clash', (req, res) => {
+  const {
+    r = '1',
+    arena = 'Random Arena',
+    n1 = 'Corner 1',
+    c1 = 'Fighter 1',
+    s1 = 'None',
+    h1 = 'None',
+    n2 = 'Corner 2',
+    c2 = 'Fighter 2',
+    s2 = 'None',
+    h2 = 'None',
+    w = '',
+    v = '',
+  } = req.query;
+
+  const p1Badge = w === 'p1' ? ' 🏆' : '';
+  const p2Badge = w === 'p2' ? ' 🏆' : '';
+  const title = `⚔️ ${c1}${p1Badge} vs ${c2}${p2Badge} — Round ${r}`;
+
+  const descLines = [
+    `🏟️ Arena: ${arena}`,
+    `🔴 ${n1}: ${c1} | ${s1} | Nerf: ${h1}`,
+    `🔵 ${n2}: ${c2} | ${s2} | Nerf: ${h2}`,
+  ];
+  if (v) descLines.push(`⚖️ AI Judge: ${v}`);
+  const description = descLines.join('\n');
+
+  res.send(`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>${escHtml(title)} | VerseClash</title>
+  <meta name="theme-color" content="#f59e0b" />
+  <meta property="og:site_name" content="VERSECLASH — Click to Play" />
+  <meta property="og:title" content="${escHtml(title)}" />
+  <meta property="og:description" content="${escHtml(description)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://verseclash.me/" />
+  <meta http-equiv="refresh" content="0;url=/" />
+  <script>window.location.replace("/");</script>
+</head>
+<body style="background:#020617;color:#f8fafc;font-family:sans-serif;padding:2rem;">
+  <p>Redirecting to <a href="/" style="color:#fbbf24;">VerseClash</a>...</p>
+</body>
+</html>`);
+});
 
 const rooms = new Map();
 
