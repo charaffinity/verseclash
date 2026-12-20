@@ -308,52 +308,38 @@
 
         let latestRoomState = null;
 
-    function shareMatchupToDiscord() {
+      function shareMatchupToDiscord() {
       if (!latestRoomState || !latestRoomState.matchup) return;
       const m = latestRoomState.matchup;
       const p1 = m.p1 || {};
       const p2 = m.p2 || {};
-      const v1 = Object.values(m.votes || {}).filter((v) => v === 'p1').length;
-      const v2 = Object.values(m.votes || {}).filter((v) => v === 'p2').length;
-      const totalVotes = v1 + v2;
-      const p1Pct = totalVotes ? Math.round((v1 / totalVotes) * 100) : 0;
-      const p2Pct = totalVotes ? Math.round((v2 / totalVotes) * 100) : 0;
 
-      const p1Tag = m.winner === 'p1' ? ` (🏆 WINNER${totalVotes ? ` — ${p1Pct}% Votes` : ''})` : (totalVotes ? ` (${p1Pct}% Votes)` : '');
-      const p2Tag = m.winner === 'p2' ? ` (🏆 WINNER${totalVotes ? ` — ${p2Pct}% Votes` : ''})` : (totalVotes ? ` (${p2Pct}% Votes)` : '');
+      const params = new URLSearchParams({
+        r: String(latestRoomState.round || 1),
+        arena: m.scenarioCard?.name || 'Standard Arena',
+        n1: p1.name || 'Corner 1',
+        c1: p1.charCard?.name || 'Unknown',
+        s1: p1.sysCard?.name || 'None',
+        h1: p1.nerfCard?.name || 'None',
+        n2: p2.name || 'Corner 2',
+        c2: p2.charCard?.name || 'Unknown',
+        s2: p2.sysCard?.name || 'None',
+        h2: p2.nerfCard?.name || 'None',
+        w: m.winner || '',
+        v: m.aiVerdict ? m.aiVerdict.replace(/\s+/g, ' ').trim().slice(0, 180) : '',
+      });
 
-      const lines = [
-        `**⚔️ VERSECLASH — ROUND ${latestRoomState.round || 1} RECAP**`,
-        m.scenarioCard ? `**🏟️ Arena:** *${m.scenarioCard.name}*` : '',
-        '',
-        `**🔴 Corner 1 — ${p1.name || 'Player 1'}${p1Tag}**`,
-        `• **Fighter:** ${p1.charCard?.name || 'Unknown'}`,
-        `• **System:** ${p1.sysCard?.name || 'None'}`,
-        `• **Handicap:** *${p1.nerfCard?.name || 'None'}*`,
-        '',
-        `**🔵 Corner 2 — ${p2.name || 'Player 2'}${p2Tag}**`,
-        `• **Fighter:** ${p2.charCard?.name || 'Unknown'}`,
-        `• **System:** ${p2.sysCard?.name || 'None'}`,
-        `• **Handicap:** *${p2.nerfCard?.name || 'None'}*`,
-      ];
+      const shareUrl = `${window.location.origin}/clash?${params.toString()}`;
 
-      if (m.aiVerdict) {
-        const cleanVerdict = m.aiVerdict.replace(/\s+/g, ' ').trim().slice(0, 280);
-        lines.push('', `**⚖️ AI Judge:** *${cleanVerdict}${m.aiVerdict.length > 280 ? '...' : ''}*`);
-      }
-
-      lines.push('', `🔥 **Settle your own agenda:** https://verseclash.me`);
-
-      navigator.clipboard.writeText(lines.filter((l) => l !== null).join('\n')).then(() => {
+      navigator.clipboard.writeText(shareUrl).then(() => {
         const btn = document.getElementById('btnShareDiscord');
         if (btn) {
           const orig = btn.innerHTML;
-          btn.innerHTML = '✅ Copied for Discord!';
+          btn.innerHTML = '✅ Copied Embed Link!';
           setTimeout(() => (btn.innerHTML = orig), 2200);
         }
       });
     }
-
 
     function sendChat(e) {
       e.preventDefault();
