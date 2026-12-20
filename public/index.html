@@ -339,9 +339,9 @@
       });
       const { id } = await res.json();
       const shortUrl = `${window.location.origin}/c/${id}`;
-      const discordPaste = `[⚔️ ${payload.c1} vs ${payload.c2} — VerseClash Round ${payload.r}](${shortUrl})`;
 
-      await navigator.clipboard.writeText(discordPaste);
+
+      await navigator.clipboard.writeText(shortUrl);
       const btn = document.getElementById('btnShareDiscord');
       if (btn) {
         const orig = btn.innerHTML;
