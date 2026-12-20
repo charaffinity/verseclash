@@ -308,38 +308,48 @@
 
         let latestRoomState = null;
 
-      function shareMatchupToDiscord() {
+          async function shareMatchupToDiscord() {
       if (!latestRoomState || !latestRoomState.matchup) return;
       const m = latestRoomState.matchup;
       const p1 = m.p1 || {};
       const p2 = m.p2 || {};
 
-      const params = new URLSearchParams({
+      const payload = {
         r: String(latestRoomState.round || 1),
         arena: m.scenarioCard?.name || 'Standard Arena',
         n1: p1.name || 'Corner 1',
         c1: p1.charCard?.name || 'Unknown',
+        f1: p1.charCard?.form || '',
+        img1: p1.charCard?.image || '',
         s1: p1.sysCard?.name || 'None',
         h1: p1.nerfCard?.name || 'None',
         n2: p2.name || 'Corner 2',
         c2: p2.charCard?.name || 'Unknown',
+        f2: p2.charCard?.form || '',
+        img2: p2.charCard?.image || '',
         s2: p2.sysCard?.name || 'None',
         h2: p2.nerfCard?.name || 'None',
         w: m.winner || '',
-        v: m.aiVerdict ? m.aiVerdict.replace(/\s+/g, ' ').trim().slice(0, 180) : '',
-      });
+      };
 
-      const shareUrl = `${window.location.origin}/clash?${params.toString()}`;
-
-      navigator.clipboard.writeText(shareUrl).then(() => {
-        const btn = document.getElementById('btnShareDiscord');
-        if (btn) {
-          const orig = btn.innerHTML;
-          btn.innerHTML = '✅ Copied Embed Link!';
-          setTimeout(() => (btn.innerHTML = orig), 2200);
-        }
+      const res = await fetch('/api/save-clash', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
       });
+      const { id } = await res.json();
+      const shortUrl = `${window.location.origin}/c/${id}`;
+      const discordPaste = `[⚔️ ${payload.c1} vs ${payload.c2} — VerseClash Round ${payload.r}](${shortUrl})`;
+
+      await navigator.clipboard.writeText(discordPaste);
+      const btn = document.getElementById('btnShareDiscord');
+      if (btn) {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '✅ Copied Visual Card!';
+        setTimeout(() => (btn.innerHTML = orig), 2200);
+      }
     }
+
 
     function sendChat(e) {
       e.preventDefault();
